@@ -1,5 +1,11 @@
 # GRH golf: keywords, notations and applications written more compactly
 
+> **Status of this branch.** It is not entered in the challenge. It holds states that use two tables of
+> names read by a parser (see below); whether such tables are within the challenge's rule about data is
+> open. The entered state is on the branch `grh-golf-entry` (25,643 lines, no tables). The state of this
+> commit has 22,490 lines. It passed a check of every module on its own; the full run of
+> `scripts/verify.py` was still in progress when it was committed.
+
 An entry for the [Shortest Riemann Hypothesis Proof](https://github.com/open-challenges/shortest-riemann-hypothesis-proof)
 challenge (tracks `rh` and `grh`). It is the Lean 4 proof of the Riemann hypothesis and of the
 generalized Riemann hypothesis for Dirichlet L-functions by Levent Alpöge (with Claude), in the
@@ -18,7 +24,10 @@ The proofs are the same proof scripts, token for token, apart from how they are 
   syntax kind, not at the spelling, so the text means the same.
 - One more parser lets the arguments of an application follow without white space where the tokens
   stay apart anyway (`f(x)`, `f⟨a,b⟩`).
-- One-character notations stand for the library constants and for terms such as `by simp`.
+- Two tables in the prelude, `iT` and `fT`, give 5135 characters that are read as the identifier
+  of a constant and 2325 characters that are read as a field access `.name`. A parser puts the
+  identifier itself into the syntax tree, so Lean sees the same tree as for the written-out name.
+  A few one-character notations stand for terms such as `by simp`.
 - `f a (g x)` is written `f a <| g x` where that is the same term.
 
 `maps/keywords.tsv` lists every character with what it stands for, `maps/names.tsv` and

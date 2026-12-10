@@ -50,9 +50,9 @@ commit 18efe4c, every file under src/ except Statements.lean was written again b
 a prelude (namespace ZZ9) that declares: for about 246 keywords and symbols of Lean's and
 Mathlib's syntax, a second parser of the same syntax kind in which the keyword is one character
 (some for a sequence such as `:= by`, `simp [`, `.1`); a parser for an application whose arguments
-are attached without white space; one-character notations for 2343 constants of Lean and
-Mathlib and for terms such as `by simp`; and 424 more aliases (`alias`) of
-theorems of Mathlib and Lean that are used through field notation. With these the proofs are
+are attached without white space; two tables in the prelude, read by two parsers: `iT` gives 5135 characters that are read as
+the identifier of a constant of Lean, Mathlib or this entry, `fT` gives 2325 characters that are
+read as `.name` (a field access); one-character notations for terms such as `by simp`. With these the proofs are
 written more compactly; a further 783 names of the entry's own declarations were
 shortened; `f a (g x)` is written `f a <| g x` where that is the same term; and the layout was
 redone. No statement, definition or proof step was added or removed. Where the compact form

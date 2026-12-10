@@ -34,7 +34,8 @@ with open(os.path.join(maps, "keywords.tsv"), "w", encoding="utf-8") as fh:
     for name, ch in sorted(cfg["chars"].items(), key=lambda kv: kv[1]):
         fh.write(f"{ch}\t{name}\tkeyword or symbol of Lean/Mathlib syntax\n")
     for const, (ch, ctxs) in sorted(cfg.get("notation", {}).items(), key=lambda kv: kv[1][0]):
-        fh.write(f"{ch}\t{const}\tnotation for a constant\n")
+        shown = ".".join(ren["map"].get(p, p) for p in const.split(".")) if cfg.get("identmode") else const
+        fh.write(f"{ch}\t{shown}\t{'identifier of a constant (table iT)' if cfg.get('identmode') else 'notation for a constant'}\n")
     for tac, (ch, _) in sorted(cfg.get("bynote", {}).items(), key=lambda kv: kv[1][0]):
         fh.write(f"{ch}\tby {tac}\tnotation for a term\n")
     for const, atom in sorted(cfg.get("field", {}).items()):
@@ -70,6 +71,22 @@ for f in extra:
         shutil.copy(f, os.path.join(maps, os.path.basename(f)))
 n_note = len(cfg.get("notation", {}))
 n_kw = len(cfg["chars"]) + len({c for d in cfg["descr"] for c in d["map"].values()} - set(cfg["chars"].values()))
+ident = bool(cfg.get("identmode"))
+n_fld = len(cfg.get("fieldchars") or {})
+# how the characters for constants work: `notation` (rounds up to 7) or two tables read by parsers (from round 8)
+if ident:
+    notice_names = (f"two tables in the prelude, read by two parsers: `iT` gives {n_note} characters that are read as\n"
+                    f"the identifier of a constant of Lean, Mathlib or this entry, `fT` gives {n_fld} characters that are\n"
+                    "read as `.name` (a field access); one-character notations for terms such as `by simp`")
+    readme_names = (f"- Two tables in the prelude, `iT` and `fT`, give {n_note} characters that are read as the identifier\n"
+                    f"  of a constant and {n_fld} characters that are read as a field access `.name`. A parser puts the\n"
+                    "  identifier itself into the syntax tree, so Lean sees the same tree as for the written-out name.\n"
+                    "  A few one-character notations stand for terms such as `by simp`.")
+else:
+    notice_names = (f"one-character notations for {n_note} constants of Lean and\n"
+                    f"Mathlib and for terms such as `by simp`; and {len(cfg.get('field', {}))} more aliases (`alias`) of\n"
+                    "theorems of Mathlib and Lean that are used through field notation")
+    readme_names = "- One-character notations stand for the library constants and for terms such as `by simp`."
 with open(os.path.join(B, "dl/best/NOTICE"), encoding="utf-8") as fh:
     notice = fh.read().rstrip("\n")
 notice += f"""
@@ -80,9 +97,7 @@ commit 18efe4c, every file under src/ except Statements.lean was written again b
 a prelude (namespace ZZ9) that declares: for about {n_kw} keywords and symbols of Lean's and
 Mathlib's syntax, a second parser of the same syntax kind in which the keyword is one character
 (some for a sequence such as `:= by`, `simp [`, `.1`); a parser for an application whose arguments
-are attached without white space; one-character notations for {n_note} constants of Lean and
-Mathlib and for terms such as `by simp`; and {len(cfg.get("field", {}))} more aliases (`alias`) of
-theorems of Mathlib and Lean that are used through field notation. With these the proofs are
+are attached without white space; {notice_names}. With these the proofs are
 written more compactly; a further {len(ren["map"])} names of the entry's own declarations were
 shortened; `f a (g x)` is written `f a <| g x` where that is the same term; and the layout was
 redone. No statement, definition or proof step was added or removed. Where the compact form
@@ -117,7 +132,7 @@ The proofs are the same proof scripts, token for token, apart from how they are 
   syntax kind, not at the spelling, so the text means the same.
 - One more parser lets the arguments of an application follow without white space where the tokens
   stay apart anyway (`f(x)`, `f⟨a,b⟩`).
-- One-character notations stand for the library constants and for terms such as `by simp`.
+{readme_names}
 - `f a (g x)` is written `f a <| g x` where that is the same term.
 
 `maps/keywords.tsv` lists every character with what it stands for, `maps/names.tsv` and
