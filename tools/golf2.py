@@ -220,6 +220,20 @@ def write(src: str, dump: str, parsers: Parsers, cfg: dict, out: str, log: str |
            "fieldchars": cfg.get("fieldchars") or {},
            "plain": plain, "soft": soft, "softer": softer, "nosimp": nosimp, "all_plain": all_plain, "lists": cfg.get("lists", {}), "tokens": tokens,
            "used": collections.Counter(), "fixes": parse_log(log), "applied": collections.Counter()}
+    trace_path = os.environ.get("GOLF_TRACE")       # analysis only: where every token went (tools/phrases.py)
+    ctx["trace"] = {} if trace_path else None
+    ctx["phrases"] = cfg.get("phrases") or {}        # text -> [character, rank]
+    ctx["phr_trace"] = {}
+    ctx["nophrase"] = set()
+    if ctx["phrases"]:
+        with open(cfg["phrase_trace"], encoding="utf-8") as fh:
+            for mod, pos, piece, tr in json.load(fh):
+                ctx["phr_trace"][(mod, pos)] = (piece, tr)
+        ctx["term_kinds"] = {k for k, d in parsers.info.items() if "term" in (d.get("cats") or [])}
+        alias_chars |= {v[0] for v in ctx["phrases"].values()}
+        np_path = os.environ.get("GOLF_NOPHRASE")
+        if np_path and os.path.exists(np_path):
+            ctx["nophrase"] = {(mod, pos) for mod, pos in json.load(open(np_path, encoding="utf-8"))}
     os.makedirs(out, exist_ok=True)
     total_before = total_after = 0
     maps = {}
@@ -233,6 +247,9 @@ def write(src: str, dump: str, parsers: Parsers, cfg: dict, out: str, log: str |
         total_after += len(text)
     with open(os.path.join(out, "_map.json"), "w", encoding="utf-8") as fh:
         json.dump(maps, fh)
+    if trace_path:
+        with open(trace_path, "w", encoding="utf-8") as fh:
+            json.dump([[mod, pos, piece, tr] for (mod, pos), (piece, tr) in ctx["trace"].items()], fh, ensure_ascii=False)
     print(f"characters: {total_before} -> {total_after}; plain commands: {ctx['applied']['plain']}, keyword-only commands: {ctx['applied']['soft']}")
     print("linter findings:", {k: v for k, v in ctx["applied"].items() if k not in ("plain", "soft", "attached", "joined")}, "of", sum(len(v) for v in ctx["fixes"].values()))
     print("replacements:", sum(ctx["used"].values()), "with", len(ctx["used"]), "characters; arguments attached:", ctx["applied"]["attached"])
@@ -463,6 +480,34 @@ def rewrite_module(m, parsers: Parsers, cfg: dict, ctx: dict):
                         if nxt is not None and nxt not in (")", "]", "⟩", ",", ";", "}", "<;>", "|"):
                             continue
                     whole[sp[0]] = (sp[1], bn[0])
+            # (round 11) a repeated phrase (a complete term) as one character: a `notation` of the prelude.
+            # Which text a node gets is known from a first run without phrases (its trace, cfg["phrase_trace"]).
+            if ctx.get("phrases") and not is_soft and (m.name, c["s"]) not in ctx.get("nophrase", ()):
+                t0 = ctx["phr_trace"].get((m.name, c["s"]))
+                if t0 is not None:
+                    piece0, tr0 = t0
+                    by_start = {a: o0 for a, b, o0, o1 in tr0}
+                    by_end = {b: o1 for a, b, o0, o1 in tr0}
+                    cands = []
+                    for nd in golflib.nodes(c["stx"]):
+                        if nd[0] not in ctx["term_kinds"]:
+                            continue
+                        lv = golflib.leaves(nd)
+                        if len(lv) < 2:
+                            continue
+                        o0, o1 = by_start.get(lv[0][0]), by_end.get(lv[-1][1])
+                        if o0 is None or o1 is None:
+                            continue
+                        ph = ctx["phrases"].get(piece0[o0:o1])
+                        if ph is not None:
+                            cands.append((ph[1], lv[0][0], lv[-1][1], ph[0]))
+                    cands.sort()
+                    spans = [(x, y[0]) for x, y in whole.items()] + noalias + drop
+                    for rank, a0, b0, ch0 in cands:
+                        if any(x < b0 and a0 < y for x, y in spans):
+                            continue
+                        whole[a0] = (b0, ch0)
+                        spans.append((a0, b0))
             # `f a (g x)` at the end of a delimited term is written `f a <| g x` (with the alias of `<|`)
             pipe_open, pipe_close = set(), set()
             if ctx["pipe"] and not is_soft:
@@ -511,6 +556,7 @@ def rewrite_module(m, parsers: Parsers, cfg: dict, ctx: dict):
             holec = cfg.get("hole") if juxta else None
             byfuse = cfg.get("byfuse") or {}
             oneby = golflib.single_by(c["stx"]) if byfuse and not hard_soft else {}
+            trace = [] if ctx.get("trace") is not None else None
             prev_alias = False
             prev_text = prev_new = ""
             dropped = nl = False
@@ -677,6 +723,9 @@ def rewrite_module(m, parsers: Parsers, cfg: dict, ctx: dict):
                             ctx["applied"]["attached"] += 1
                         elif not ((prev_alias or is_alias) and lexical and a not in keep_ws):
                             buf.append(" ")
+                if trace is not None:
+                    o0 = sum(len(x) for x in buf)
+                    trace.append((a, b, o0, o0 + len(new)))
                 buf.append(new)
                 prev_alias, prev_text, prev_new = is_alias or tail_alias, text, new
                 dropped = nl = False
@@ -685,6 +734,8 @@ def rewrite_module(m, parsers: Parsers, cfg: dict, ctx: dict):
         if p != c["e"] and m.data[p:c["e"]].strip():
             raise Incomplete(f"command at {c['s']} ends at {c['e']}, tokens end at {p}")
         piece = "".join(buf)
+        if ctx.get("trace") is not None and not is_plain and "\n" not in piece:
+            ctx["trace"][(m.name, c["s"])] = (piece, trace)
         if (not is_plain and agroups and c["stx"] != 0 and c["stx"][0] == "Batteries.Tactic.Alias.alias" and len(toks) == 4
                 and m.text(toks[3][0], toks[3][1]) in agroups and "\n" not in piece):
             tgt = m.text(toks[3][0], toks[3][1])

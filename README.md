@@ -2,9 +2,9 @@
 
 > **Status of this branch.** It is not entered in the challenge. It holds states that use two tables of
 > names read by a parser (see below); whether such tables are within the challenge's rule about data is
-> open. The entered state is on the branch `grh-golf-entry` (25,643 lines, no tables). The state of this
-> commit has 22,490 lines. It passed a check of every module on its own; the full run of
-> `scripts/verify.py` was still in progress when it was committed.
+> open. The entered state is on the branch `grh-golf-entry` (no tables). The state of this commit has
+> 22,116 lines and passed the full run of `scripts/verify.py` (both tracks, 52,817 constants replayed
+> through the kernel, the three permitted axioms only). The previous commit (22,490 lines) passed it too.
 
 An entry for the [Shortest Riemann Hypothesis Proof](https://github.com/open-challenges/shortest-riemann-hypothesis-proof)
 challenge (tracks `rh` and `grh`). It is the Lean 4 proof of the Riemann hypothesis and of the
