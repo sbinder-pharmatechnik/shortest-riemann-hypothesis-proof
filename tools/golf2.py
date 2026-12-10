@@ -299,7 +299,8 @@ def list_break_free(m, toks, i: int) -> bool:
     break can spoil the columns: what follows the list on that line moves left with the shorter text, and
     a tactic after `;` must not stand left of the first tactic of its block (10.12.2026, module c)."""
     a0, b0, t0, path0 = toks[i - 1]
-    if t0 != "a" or m.data[a0:b0] != b"," or len(path0) < 2 or path0[-1] != "null" or path0[-2] not in LIST_KINDS:
+    kinds = [k for k in path0 if k != "null"]
+    if t0 != "a" or m.data[a0:b0] != b"," or not path0 or path0[-1] != "null" or not kinds or kinds[-1] not in LIST_KINDS:
         return False
     n = len(path0)
     k = i

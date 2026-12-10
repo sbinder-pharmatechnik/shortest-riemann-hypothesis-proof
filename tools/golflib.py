@@ -207,6 +207,9 @@ def const_refs(m: Module, c: dict):
         if not suffix_ok(text, cn):
             continue
         where = "no" if a in blocked else context(path)
+        if before is not None and m.data[before[0]:before[1]] == b"$":
+            yield a, b, text, cn, "no"       # `$c` in `congr(... $c ...)`: an antiquotation takes an identifier
+            continue
         # `simp [← foo]`: given the lemma's own name, simp also drops the forward direction; given a
         # term it does not, and loops (seen with mul_assoc). Those keep the name.
         if not IDENT_MODE and where == "simp" and before is not None and m.text(*before) in ("←", "<-"):

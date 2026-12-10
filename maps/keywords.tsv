@@ -77,8 +77,8 @@ token	stands for	kind
 ы	all_goals	keyword or symbol of Lean/Mathlib syntax
 ь	rw	keyword or symbol of Lean/Mathlib syntax
 э	mod_cast	keyword or symbol of Lean/Mathlib syntax
-ю	intros	keyword or symbol of Lean/Mathlib syntax
-я	at	keyword or symbol of Lean/Mathlib syntax
+ю	at	keyword or symbol of Lean/Mathlib syntax
+я	intros	keyword or symbol of Lean/Mathlib syntax
 ѐ	aesop_cat	keyword or symbol of Lean/Mathlib syntax
 ё	→ₗ[	keyword or symbol of Lean/Mathlib syntax
 ђ	ring	keyword or symbol of Lean/Mathlib syntax
@@ -92,20 +92,20 @@ token	stands for	kind
 њ	then	keyword or symbol of Lean/Mathlib syntax
 ћ	else	keyword or symbol of Lean/Mathlib syntax
 ќ	split_ifs	keyword or symbol of Lean/Mathlib syntax
-ѝ	∘ₗ	keyword or symbol of Lean/Mathlib syntax
-ў	generalize	keyword or symbol of Lean/Mathlib syntax
+ѝ	generalize	keyword or symbol of Lean/Mathlib syntax
+ў	∘ₗ	keyword or symbol of Lean/Mathlib syntax
 џ	ring_nf	keyword or symbol of Lean/Mathlib syntax
 Ѡ	filter_upwards	keyword or symbol of Lean/Mathlib syntax
 ѡ	seal	keyword or symbol of Lean/Mathlib syntax
-Ѣ	algebraize	keyword or symbol of Lean/Mathlib syntax
-ѣ	measurability	keyword or symbol of Lean/Mathlib syntax
+Ѣ	measurability	keyword or symbol of Lean/Mathlib syntax
+ѣ	algebraize	keyword or symbol of Lean/Mathlib syntax
 Ѥ	rcases	keyword or symbol of Lean/Mathlib syntax
 ѥ	by_contra!	keyword or symbol of Lean/Mathlib syntax
 Ѧ	GL	keyword or symbol of Lean/Mathlib syntax
 ѧ	field_simp	keyword or symbol of Lean/Mathlib syntax
 Ѩ	set	keyword or symbol of Lean/Mathlib syntax
-ѩ	match_scalars	keyword or symbol of Lean/Mathlib syntax
-Ѫ	choose!	keyword or symbol of Lean/Mathlib syntax
+ѩ	choose!	keyword or symbol of Lean/Mathlib syntax
+Ѫ	match_scalars	keyword or symbol of Lean/Mathlib syntax
 ѫ	replace	keyword or symbol of Lean/Mathlib syntax
 Ѭ	first	keyword or symbol of Lean/Mathlib syntax
 ѭ	refine'	keyword or symbol of Lean/Mathlib syntax
@@ -125,16 +125,16 @@ token	stands for	kind
 ѻ	norm_num	keyword or symbol of Lean/Mathlib syntax
 Ѽ	solve_by_elim	keyword or symbol of Lean/Mathlib syntax
 ѽ	infer_instance	keyword or symbol of Lean/Mathlib syntax
-Ѿ	peel	keyword or symbol of Lean/Mathlib syntax
-ѿ	field	keyword or symbol of Lean/Mathlib syntax
+Ѿ	field	keyword or symbol of Lean/Mathlib syntax
+ѿ	peel	keyword or symbol of Lean/Mathlib syntax
 Ҁ	→ₐ[	keyword or symbol of Lean/Mathlib syntax
 ҁ	unfold	keyword or symbol of Lean/Mathlib syntax
 Ҋ	simps!	keyword or symbol of Lean/Mathlib syntax
-ҋ	→L[	keyword or symbol of Lean/Mathlib syntax
-Ҍ	⊕ᵥ	keyword or symbol of Lean/Mathlib syntax
+ҋ	⊕ᵥ	keyword or symbol of Lean/Mathlib syntax
+Ҍ	→L[	keyword or symbol of Lean/Mathlib syntax
 ҍ	by_cases!	keyword or symbol of Lean/Mathlib syntax
-Ҏ	try	keyword or symbol of Lean/Mathlib syntax
-ҏ	push_cast	keyword or symbol of Lean/Mathlib syntax
+Ҏ	push_cast	keyword or symbol of Lean/Mathlib syntax
+ҏ	try	keyword or symbol of Lean/Mathlib syntax
 Ґ	nth_rw	keyword or symbol of Lean/Mathlib syntax
 ґ	ac_rfl	keyword or symbol of Lean/Mathlib syntax
 Ғ	use!	keyword or symbol of Lean/Mathlib syntax
@@ -156,27 +156,27 @@ token	stands for	kind
 Ң	→+	keyword or symbol of Lean/Mathlib syntax
 ң	⁻¹'	keyword or symbol of Lean/Mathlib syntax
 Ҥ	|>	keyword or symbol of Lean/Mathlib syntax
-ҥ	introv	keyword or symbol of Lean/Mathlib syntax
-Ҧ	dsimp	keyword or symbol of Lean/Mathlib syntax
+ҥ	dsimp	keyword or symbol of Lean/Mathlib syntax
+Ҧ	introv	keyword or symbol of Lean/Mathlib syntax
 ҧ	[X]	keyword or symbol of Lean/Mathlib syntax
 Ҩ	∫⁻	keyword or symbol of Lean/Mathlib syntax
-ҩ	extract_lets	keyword or symbol of Lean/Mathlib syntax
-Ҫ	rotate_right	keyword or symbol of Lean/Mathlib syntax
+ҩ	rotate_right	keyword or symbol of Lean/Mathlib syntax
+Ҫ	extract_lets	keyword or symbol of Lean/Mathlib syntax
 ҫ	revert	keyword or symbol of Lean/Mathlib syntax
 Ҭ	norm	keyword or symbol of Lean/Mathlib syntax
 ҭ	⊗ₜ	keyword or symbol of Lean/Mathlib syntax
 Ү	rify	keyword or symbol of Lean/Mathlib syntax
 ү	simp!	keyword or symbol of Lean/Mathlib syntax
 Ұ	contrapose!	keyword or symbol of Lean/Mathlib syntax
-ұ	∘L	keyword or symbol of Lean/Mathlib syntax
-Ҳ	cases'	keyword or symbol of Lean/Mathlib syntax
+ұ	cases'	keyword or symbol of Lean/Mathlib syntax
+Ҳ	∘L	keyword or symbol of Lean/Mathlib syntax
 ҳ	generalize_proofs	keyword or symbol of Lean/Mathlib syntax
-Ҵ	rcongr	keyword or symbol of Lean/Mathlib syntax
-ҵ	subsingleton	keyword or symbol of Lean/Mathlib syntax
-Ҷ	≪≫ₗ	keyword or symbol of Lean/Mathlib syntax
-ҷ	fun_induction	keyword or symbol of Lean/Mathlib syntax
+Ҵ	subsingleton	keyword or symbol of Lean/Mathlib syntax
+ҵ	rcongr	keyword or symbol of Lean/Mathlib syntax
+Ҷ	fun_induction	keyword or symbol of Lean/Mathlib syntax
+ҷ	swap	keyword or symbol of Lean/Mathlib syntax
 Ҹ	ring!	keyword or symbol of Lean/Mathlib syntax
-ҹ	swap	keyword or symbol of Lean/Mathlib syntax
+ҹ	≪≫ₗ	keyword or symbol of Lean/Mathlib syntax
 Һ	//	keyword or symbol of Lean/Mathlib syntax
 һ	→ₛₗ[	keyword or symbol of Lean/Mathlib syntax
 Ҽ	lift	keyword or symbol of Lean/Mathlib syntax
@@ -195,12 +195,12 @@ token	stands for	kind
 Ӊ	noncomm_ring	keyword or symbol of Lean/Mathlib syntax
 ӊ	≃ₗ[	keyword or symbol of Lean/Mathlib syntax
 Ӌ	ᵥ*	keyword or symbol of Lean/Mathlib syntax
-ӌ	nontriviality	keyword or symbol of Lean/Mathlib syntax
-Ӎ	linarith!	keyword or symbol of Lean/Mathlib syntax
-ӎ	cat_disch	keyword or symbol of Lean/Mathlib syntax
-ӏ	rwa	keyword or symbol of Lean/Mathlib syntax
-Ӑ	subst	keyword or symbol of Lean/Mathlib syntax
-ӑ	contrapose	keyword or symbol of Lean/Mathlib syntax
+ӌ	subst	keyword or symbol of Lean/Mathlib syntax
+Ӎ	cat_disch	keyword or symbol of Lean/Mathlib syntax
+ӎ	rwa	keyword or symbol of Lean/Mathlib syntax
+ӏ	linarith!	keyword or symbol of Lean/Mathlib syntax
+Ӑ	contrapose	keyword or symbol of Lean/Mathlib syntax
+ӑ	nontriviality	keyword or symbol of Lean/Mathlib syntax
 Ӓ	rotate_left	keyword or symbol of Lean/Mathlib syntax
 ӓ	ac_nf	keyword or symbol of Lean/Mathlib syntax
 Ӕ	show	keyword or symbol of Lean/Mathlib syntax
@@ -214,24 +214,24 @@ token	stands for	kind
 Ӝ	group	keyword or symbol of Lean/Mathlib syntax
 ӝ	as_aux_lemma	keyword or symbol of Lean/Mathlib syntax
 Ӟ	grind!	keyword or symbol of Lean/Mathlib syntax
-ӟ	injections	keyword or symbol of Lean/Mathlib syntax
+ӟ	∗ₘ	keyword or symbol of Lean/Mathlib syntax
 Ӡ	on_goal	keyword or symbol of Lean/Mathlib syntax
-ӡ	∗ₘ	keyword or symbol of Lean/Mathlib syntax
-Ӣ	trans	keyword or symbol of Lean/Mathlib syntax
-ӣ	^[	keyword or symbol of Lean/Mathlib syntax
-Ӥ	∘ₛₗ	keyword or symbol of Lean/Mathlib syntax
+ӡ	injections	keyword or symbol of Lean/Mathlib syntax
+Ӣ	∘ₛₗ	keyword or symbol of Lean/Mathlib syntax
+ӣ	trans	keyword or symbol of Lean/Mathlib syntax
+Ӥ	^[	keyword or symbol of Lean/Mathlib syntax
 ӥ	∘'	keyword or symbol of Lean/Mathlib syntax
 Ӧ	wlog	keyword or symbol of Lean/Mathlib syntax
-ӧ	rw_mod_cast	keyword or symbol of Lean/Mathlib syntax
-Ө	=>	keyword or symbol of Lean/Mathlib syntax
+ӧ	=>	keyword or symbol of Lean/Mathlib syntax
+Ө	rw_mod_cast	keyword or symbol of Lean/Mathlib syntax
 ө	rename_i	keyword or symbol of Lean/Mathlib syntax
 Ӫ	repeat'	keyword or symbol of Lean/Mathlib syntax
 ӫ	apply_assumption	keyword or symbol of Lean/Mathlib syntax
 Ӭ	conv_rhs	keyword or symbol of Lean/Mathlib syntax
 ӭ	trivial	keyword or symbol of Lean/Mathlib syntax
 Ӯ	ℚ≥0	keyword or symbol of Lean/Mathlib syntax
-ӯ	𝒪[	keyword or symbol of Lean/Mathlib syntax
-Ӱ	cexp	keyword or symbol of Lean/Mathlib syntax
+ӯ	cexp	keyword or symbol of Lean/Mathlib syntax
+Ӱ	𝒪[	keyword or symbol of Lean/Mathlib syntax
 ӱ	→₀	keyword or symbol of Lean/Mathlib syntax
 Ӳ	decide	keyword or symbol of Lean/Mathlib syntax
 ӳ	to	keyword or symbol of Lean/Mathlib syntax
@@ -1413,20 +1413,1195 @@ token	stands for	kind
 낓	IntermediateField	notation for a constant
 낔	Function.prod	notation for a constant
 낕	Equiv.mulLeft	notation for a constant
-낖	by aesop	notation for a term
-낗	by aesop_cat	notation for a term
-나	by bound	notation for a term
-낙	by fun_prop	notation for a term
-낚	by grind	notation for a term
-낛	by lia	notation for a term
-난	by measurability	notation for a term
-낝	by omega	notation for a term
-낞	by positivity	notation for a term
-낟	by simp	notation for a term
-날	by simp [ * ]	notation for a term
-낡	by simp_all	notation for a term
-낢	by simpa	notation for a term
-낣	by tauto	notation for a term
+낖	Subgroup.fintypeOfIndexNeZero	notation for a constant
+낗	MvPolynomial.aeval_bind₁	notation for a constant
+나	Matrix.mulVec_add	notation for a constant
+낙	Matrix.fromBlocks_toBlocks	notation for a constant
+낚	Matrix.det_mul	notation for a constant
+낛	IsLocalization.exist_integer_multiples_of_finite	notation for a constant
+난	HasUniqueDiv.nsmul_right_injective	notation for a constant
+낝	Function.const	notation for a constant
+낞	FreeAbelianGroup.of	notation for a constant
+낟	Finset.sum_pos_iff_of_nonneg	notation for a constant
+날	Finset.subset_iff	notation for a constant
+낡	Finset.filter_eq'	notation for a constant
+낢	pow_eq_one_iff_of_nonneg	notation for a constant
+낣	inner_smul_right_eq_smul	notation for a constant
+낤	Submonoid.isUnit_iff_and	notation for a constant
+낥	Submodule.starProjection_singleton	notation for a constant
+낦	Submodule.mem_span_range_iff_exists_fun	notation for a constant
+낧	PeriodPair.lattice	notation for a constant
+남	Nat.prime_dvd_prime_iff_eq	notation for a constant
+납	MeasureTheory.setIntegral_congr_fun	notation for a constant
+낪	LinearMap.ker	notation for a constant
+낫	IsLocalization	notation for a constant
+났	Finset.sum_fiberwise_of_maps_to	notation for a constant
+낭	Equiv.ofInjective	notation for a constant
+낮	AlgHom.map_smul_of_tower	notation for a constant
+낯	AdjoinRoot.root	notation for a constant
+낰	tsum_congr	notation for a constant
+낱	sub_sub_sub_comm	notation for a constant
+낲	sub_add_sub_comm	notation for a constant
+낳	smul_assoc	notation for a constant
+내	mulLeftLinearMap	notation for a constant
+낵	eq_div_of_mul_eq	notation for a constant
+낶	enorm_smul	notation for a constant
+낷	div_nonneg	notation for a constant
+낸	add_nonneg	notation for a constant
+낹	Units.mkOfMulEqOne	notation for a constant
+낺	Submodule.sum_smul_mem	notation for a constant
+낻	StrictMono	notation for a constant
+낼	RingHom.pi	notation for a constant
+낽	Polynomial.coeff_eq_zero_of_natDegree_lt	notation for a constant
+낾	Matrix.trace_eq_neg_charpoly_coeff	notation for a constant
+낿	Matrix.entryLinearMap	notation for a constant
+냀	Fintype.sum_of_injective	notation for a constant
+냁	Finset.sum_range_sub'	notation for a constant
+냂	Finset.sum_le_sum	notation for a constant
+냃	Finset.Icc	notation for a constant
+냄	ENNReal.ofReal_pow	notation for a constant
+냅	Dvd.dvd.mul_left	notation for a constant
+냆	DFunLike.coe_injective	notation for a constant
+냇	nsmul_eq_mul	notation for a constant
+냈	not_imp_comm	notation for a constant
+냉	multiplicity	notation for a constant
+냊	mul_geom_sum	notation for a constant
+냋	le_self_pow₀	notation for a constant
+냌	isOpen_iInter_of_finite	notation for a constant
+냍	inf_le_right	notation for a constant
+냎	add_eq_zero_iff_eq_neg'	notation for a constant
+냏	Subtype.val_injective	notation for a constant
+냐	Sigma	notation for a constant
+냑	Real.rpow_neg	notation for a constant
+냒	ProperSMul.isCompact_setOfPred_inter_nonempty	notation for a constant
+냓	Polynomial.X	notation for a constant
+냔	Pi.smul_comp	notation for a constant
+냕	Option.none	notation for a constant
+냖	NumberField.IsCMField.isConj_complexConj	notation for a constant
+냗	MulEquiv.map_eq_one_iff	notation for a constant
+냘	LinearMap.range_comp	notation for a constant
+냙	Fintype.prod_eq_mul_prod_subtype_ne	notation for a constant
+냚	Finite.one_lt_card	notation for a constant
+냛	AdjoinRoot.mk	notation for a constant
+냜	AddSubgroup.relIndex_pointwise_smul	notation for a constant
+냝	Prod.mk_zero_zero	notation for a constant
+냞	MulZeroClass.mul_zero	notation for a constant
+냟	MeasureTheory.integral_inv_eq_self	notation for a constant
+냠	MeasureTheory.IsProbabilityMeasure	notation for a constant
+냡	Matrix.toLin'	notation for a constant
+냢	Matrix.nonsing_inv_eq_ringInverse	notation for a constant
+냣	Matrix.mulVec_injective_of_isUnit	notation for a constant
+냤	Finset.sum_eq_single	notation for a constant
+냥	sub_add	notation for a constant
+냦	pow_sub_mul_pow	notation for a constant
+냧	pow_mul_pow_sub	notation for a constant
+냨	mul_eq_one_iff_eq_inv'	notation for a constant
+냩	le_of_eq	notation for a constant
+냪	le_mul_of_one_le_left'	notation for a constant
+냫	le_iff_lt_or_eq	notation for a constant
+냬	iSup	notation for a constant
+냭	finprod_mem_coe_finset	notation for a constant
+냮	enorm_eq_nnnorm	notation for a constant
+냯	div_div	notation for a constant
+냰	Submodule.mem_orthogonal'	notation for a constant
+냱	Subgroup.isClosed_of_isOpen	notation for a constant
+냲	SubMulAction.mk	notation for a constant
+냳	Set.ofPred	notation for a constant
+냴	Real.pi	notation for a constant
+냵	Real.log_prod	notation for a constant
+냶	Prod.mk_one_mul_mk_one	notation for a constant
+냷	Pi.sub_def	notation for a constant
+냸	NumberField.mixedEmbedding.mixedSpace	notation for a constant
+냹	Nat.le_ceil	notation for a constant
+냺	Nat.card_eq_of_bijective	notation for a constant
+냻	NNReal.smul_def	notation for a constant
+냼	MeasureTheory.integral_fintype_prod_eq_prod	notation for a constant
+냽	MeasureTheory.distribHaarChar	notation for a constant
+냾	Matrix.algebraMap_eq_diagonal	notation for a constant
+냿	LocallyConstant	notation for a constant
+넀	IsLocalRing.residue_eq_zero_iff	notation for a constant
+넁	IsCentralScalar	notation for a constant
+넂	FunLike	notation for a constant
+넃	Fintype.card_subtype_le	notation for a constant
+넄	Finset.mem_univ	notation for a constant
+넅	FiniteField.frobeniusAlgEquivOfAlgebraic	notation for a constant
+넆	Equiv.subtypeUnivEquiv	notation for a constant
+넇	Equiv.prodCongrLeft	notation for a constant
+너	ENNReal.inv_mul_cancel	notation for a constant
+넉	Complex.sq_norm	notation for a constant
+넊	Complex.norm_eq_sqrt_sq_add_sq	notation for a constant
+넋	mul_inv_rev	notation for a constant
+넌	Real.le_log_one_add_of_nonneg	notation for a constant
+넍	Polynomial.derivative_pow	notation for a constant
+넎	IsDedekindDomain.HeightOneSpectrum.ext_iff	notation for a constant
+넏	Fin.pos'	notation for a constant
+널	not_imp_not	notation for a constant
+넑	nonZeroDivisors.ne_zero	notation for a constant
+넒	mul_ne_zero	notation for a constant
+넓	mul_le_of_le_one_left	notation for a constant
+넔	mul_inv_eq_iff_eq_mul	notation for a constant
+넕	mul_dvd_mul	notation for a constant
+넖	le_div_iff₀	notation for a constant
+넗	ite_eq_iff'	notation for a constant
+넘	eq_mul_inv_iff_mul_eq	notation for a constant
+넙	commutatorElement_def	notation for a constant
+넚	Set.finite_iUnion	notation for a constant
+넛	Set.Iio	notation for a constant
+넜	QuotientGroup.forall_mk	notation for a constant
+넝	Quotient.mk	notation for a constant
+넞	PrimeSpectrum.comap	notation for a constant
+넟	PowerSeries.subst	notation for a constant
+넠	Pi.zero_def	notation for a constant
+넡	NumberField.InfinitePlace.mk	notation for a constant
+넢	MvPowerSeries.coeff	notation for a constant
+넣	MeasureTheory.lintegral_lintegral	notation for a constant
+네	Matrix.conjTranspose_fromCols_eq_fromRows_conjTranspose	notation for a constant
+넥	IsReduced	notation for a constant
+넦	Ideal.mul_mem_mul	notation for a constant
+넧	HasEnoughRootsOfUnity	notation for a constant
+넨	Fintype.card_of_bijective	notation for a constant
+넩	Finsupp.mapRange.addEquiv	notation for a constant
+넪	ENNReal.mul_le_iff_le_inv	notation for a constant
+넫	ContinuousConstSMul.continuous_const_smul	notation for a constant
+넬	Complex.norm_eq_one_of_pow_eq_one	notation for a constant
+넭	CoeFun	notation for a constant
+넮	Algebra.leftMulMatrix	notation for a constant
+넯	AddSubgroup.ofSub	notation for a constant
+넰	sub_eq_neg_add	notation for a constant
+넱	smul_mul_assoc	notation for a constant
+넲	pow_le_one_iff	notation for a constant
+넳	mul_inv_eq_one	notation for a constant
+넴	map_zsmul	notation for a constant
+넵	map_finsuppSum	notation for a constant
+넶	map_eq_one_iff	notation for a constant
+넷	Units.norm_pos	notation for a constant
+넸	Set.rangeSplitting	notation for a constant
+넹	SModEq.sub_mem	notation for a constant
+넺	Real.norm_of_nonneg	notation for a constant
+넻	NNRat.coeHom	notation for a constant
+넼	MulSemiringAction.toAlgAut	notation for a constant
+넽	Matrix.one_mul	notation for a constant
+넾	Matrix.mul_add	notation for a constant
+넿	Matrix.map_neg	notation for a constant
+녀	Matrix.det_of_isLowerTriangular	notation for a constant
+녁	IsArtinianRing	notation for a constant
+녂	Function.extend_val_apply	notation for a constant
+녃	Finset.prod_zpow	notation for a constant
+년	Finset.Ioc	notation for a constant
+녅	Fin.exists_iff	notation for a constant
+녆	Equiv.addRight	notation for a constant
+녇	CategoryTheory.Category.id_comp	notation for a constant
+녈	AddMonoidHom.toIntLinearMap	notation for a constant
+녉	mul_inv_cancel_right	notation for a constant
+녊	map_dvd	notation for a constant
+녋	inv_mul_eq_of_eq_mul	notation for a constant
+녌	continuous_clm_apply	notation for a constant
+녍	add_pow_prime_pow_eq	notation for a constant
+녎	Submodule.toAddSubgroup	notation for a constant
+녏	Submodule.span_le	notation for a constant
+념	Submodule.span_eq_of_le	notation for a constant
+녑	Quotient.out_eq	notation for a constant
+녒	OpensMeasurableSpace	notation for a constant
+녓	MulEquiv.ofBijective	notation for a constant
+녔	MulAction.surjective	notation for a constant
+녕	Module.eval_apply_injective	notation for a constant
+녖	MeasureTheory.norm_integral_le_of_norm_le	notation for a constant
+녗	MeasureTheory.lintegral_eq_lmarginal_univ	notation for a constant
+녘	Matrix.vecMul_transpose	notation for a constant
+녙	Matrix.reindexRingEquiv	notation for a constant
+녚	Matrix.det_one_add_smul	notation for a constant
+녛	LinearMap.ext	notation for a constant
+녜	Ideal.absNorm_span_natCast	notation for a constant
+녝	Finset.sum_sigma'	notation for a constant
+녞	Finset.filter_gt_eq_Iio	notation for a constant
+녟	Fin.castLE	notation for a constant
+녠	Complex.natCast_mul_natCast_cpow	notation for a constant
+녡	AddChar.map_nsmul_eq_pow	notation for a constant
+녢	MeasureTheory.StronglyMeasurable	notation for a constant
+녣	MeasurableMul₂.measurable_mul	notation for a constant
+녤	Matrix.vecMulVec_eq	notation for a constant
+녥	Matrix.unitaryGroup	notation for a constant
+녦	Matrix.single_apply	notation for a constant
+녧	Matrix.diagonal_mem_matrix_iff	notation for a constant
+녨	Matrix.conjTranspose_transpose	notation for a constant
+녩	Fintype.card_pos	notation for a constant
+녪	Finset.prod_inv_distrib	notation for a constant
+녫	CategoryTheory.SemiCartesianMonoidalCategory.fst	notation for a constant
+녬	AlgebraicGeometry.QuasiCompact	notation for a constant
+녭	AlgebraicGeometry.IsAffineOpen	notation for a constant
+녮	AddMonoidHom.map_trace	notation for a constant
+녯	pi_dvd_iff	notation for a constant
+녰	orthonormal_iff_ite	notation for a constant
+녱	mul_left_surjective	notation for a constant
+녲	mul_left_inj'	notation for a constant
+녳	mul_le_mul	notation for a constant
+녴	map_list_prod	notation for a constant
+녵	iteratedDeriv	notation for a constant
+녶	ite_eq_iff	notation for a constant
+녷	inv_mul_cancel_left	notation for a constant
+노	deriv_comp_mul_left	notation for a constant
+녹	add_left_comm	notation for a constant
+녺	ZLattice.rank	notation for a constant
+녻	Units.val_injective	notation for a constant
+논	UnitAddCircle	notation for a constant
+녽	Subsingleton.eq_zero	notation for a constant
+녾	Sigma.uncurry	notation for a constant
+녿	Set.equivOfEq	notation for a constant
+놀	Set.Ioo	notation for a constant
+놁	Set.Ioi	notation for a constant
+놂	RingHom.ker_ne_top	notation for a constant
+놃	RingHom.codRestrict	notation for a constant
+놄	Pi.smul_apply	notation for a constant
+놅	Pi.one_def	notation for a constant
+놆	NumberField.mixedEmbedding.latticeBasis	notation for a constant
+놇	NumberField.discr_ne_zero	notation for a constant
+놈	NormedField.valuation	notation for a constant
+놉	Nonempty.some	notation for a constant
+놊	Nat.card_coe_set_eq	notation for a constant
+놋	MvPowerSeries.smul_eq_C_mul	notation for a constant
+놌	MvPolynomial.C_eq_smul_one	notation for a constant
+농	MonoidAlgebra	notation for a constant
+놎	Module.End.one_eq_id	notation for a constant
+놏	MeasurableEmbedding	notation for a constant
+놐	LinearMap.restrict_apply	notation for a constant
+놑	LinearIndepOn	notation for a constant
+높	IsEmpty	notation for a constant
+놓	Int.natAbs	notation for a constant
+놔	Function.iterate_succ'	notation for a constant
+놕	Function.Commute.iterate_eq_of_map_eq	notation for a constant
+놖	Finset.prod_coe_sort	notation for a constant
+놗	Fin.sum_const	notation for a constant
+놘	Fin.snoc	notation for a constant
+놙	Fin.last	notation for a constant
+놚	False	notation for a constant
+놛	ENNReal.tsum_sigma'	notation for a constant
+놜	ENNReal.le_ofReal_iff_toReal_le	notation for a constant
+놝	ContinuousConstSMul	notation for a constant
+놞	zero_add	notation for a constant
+놟	sup_comm	notation for a constant
+놠	prod_mem	notation for a constant
+놡	ne_of_lt	notation for a constant
+놢	logDeriv	notation for a constant
+놣	bot_le	notation for a constant
+놤	TrivSqZeroExt.fstHom	notation for a constant
+놥	Submonoid.powers	notation for a constant
+놦	Submodule.finrank_le	notation for a constant
+놧	RingHom.comp_assoc	notation for a constant
+놨	NumberField.IsCMField.isQuadraticExtension	notation for a constant
+놩	Nat.cast	notation for a constant
+놪	MvPolynomial.mapAlgHom	notation for a constant
+놫	MvPolynomial.bind₁	notation for a constant
+놬	MulAction.index_stabilizer	notation for a constant
+놭	Module.length_le_of_injective	notation for a constant
+놮	Module.finrank_linearMap_self	notation for a constant
+놯	MeasureTheory.Measure.real_def	notation for a constant
+놰	Matrix.trace_mul_cycle	notation for a constant
+놱	Matrix.fromBlocks_smul	notation for a constant
+놲	Matrix.GeneralLinearGroup.ext	notation for a constant
+놳	IsDedekindDomain.HeightOneSpectrum.intValuation_eq_exp_neg_multiplicity	notation for a constant
+놴	Exists	notation for a constant
+놵	Abelianization.commutator_subset_ker	notation for a constant
+놶	one_lt_two	notation for a constant
+놷	inf_le_of_right_le	notation for a constant
+놸	ZMod.val_one_eq_one_mod	notation for a constant
+놹	WittVector.ext_iff	notation for a constant
+놺	Subtype.val_inj	notation for a constant
+놻	Submodule.torsionBySet	notation for a constant
+놼	Set.ncard_coe_finset	notation for a constant
+놽	RingHom.sub_mem_ker_iff	notation for a constant
+놾	RingHom.comp_apply	notation for a constant
+놿	Rep	notation for a constant
+뇀	Real.exp_sub	notation for a constant
+뇁	Pi.basisFun	notation for a constant
+뇂	Nat.mul_factorial_pred	notation for a constant
+뇃	Nat.card_eq_fintype_card	notation for a constant
+뇄	MeasureTheory.integral_add_left_eq_self	notation for a constant
+뇅	MeasureTheory.integral_add'	notation for a constant
+뇆	Ideal.comap_injective_of_surjective	notation for a constant
+뇇	Function.extend	notation for a constant
+뇈	Fintype.prod_fiberwise'	notation for a constant
+뇉	Fintype.prod_eq_single	notation for a constant
+뇊	Equiv.sumCompl	notation for a constant
+뇋	AlgebraicGeometry.LocallyOfFinitePresentation	notation for a constant
+뇌	Algebra.compHom	notation for a constant
+뇍	Algebra.commutes	notation for a constant
+뇎	tsum_subtype	notation for a constant
+뇏	le_add_right	notation for a constant
+뇐	geom_sum_mul	notation for a constant
+뇑	dite_eq_left	notation for a constant
+뇒	Subgroup.relIndex_ker	notation for a constant
+뇓	Subgroup.index_ker	notation for a constant
+뇔	Real.rpow_natCast	notation for a constant
+뇕	Real.ofReal_le_enorm	notation for a constant
+뇖	Polynomial.coeff_zero_eq_eval_zero	notation for a constant
+뇗	PeriodPair.latticeEquiv_symm_apply	notation for a constant
+뇘	Nat.cast_sum	notation for a constant
+뇙	MvPolynomial.aeval_unique	notation for a constant
+뇚	Multiset.mem_replicate	notation for a constant
+뇛	Module.Dual	notation for a constant
+뇜	Matrix.updateCol	notation for a constant
+뇝	Matrix.mul_right_inj_of_invertible	notation for a constant
+뇞	Matrix.dot_mulVec_eq_sum_sum	notation for a constant
+뇟	Function.support	notation for a constant
+뇠	Finset.finite_toSet	notation for a constant
+뇡	ContinuousOn	notation for a constant
+뇢	Complex.exp_eq_exp_ℂ	notation for a constant
+뇣	AddSubgroup.vadd_def	notation for a constant
+뇤	tsum_subtype_eq_of_support_subset	notation for a constant
+뇥	norm_sum_le_of_le	notation for a constant
+뇦	norm_sub_le_of_le	notation for a constant
+뇧	mul_right_cancel₀	notation for a constant
+뇨	minpoly.irreducible	notation for a constant
+뇩	finprod_eq_single	notation for a constant
+뇪	div_le_one_of_le₀	notation for a constant
+뇫	WellFoundedGT.fix	notation for a constant
+뇬	Subsingleton.elim	notation for a constant
+뇭	Set.image_pair	notation for a constant
+뇮	Set.disjoint_left	notation for a constant
+뇯	RingHomCompTriple	notation for a constant
+뇰	Representation.subrepresentation	notation for a constant
+뇱	PadicInt.toZModPow	notation for a constant
+뇲	PSigma.mk	notation for a constant
+뇳	Nat.cast_mul	notation for a constant
+뇴	MvPolynomial.aevalTower	notation for a constant
+뇵	MvPolynomial.C_mul'	notation for a constant
+뇶	MeasureTheory.integrable_indicator_iff	notation for a constant
+뇷	MeasureTheory.integrable_const_mul_iff	notation for a constant
+뇸	Matrix.toEuclideanLin	notation for a constant
+뇹	Matrix.mul_left_inj_of_invertible	notation for a constant
+뇺	Matrix.fromBlocks_add	notation for a constant
+뇻	Matrix.charpoly_monic	notation for a constant
+뇼	LinearOrder.lift'	notation for a constant
+뇽	LinearIsometry.integral_comp_comm	notation for a constant
+뇾	IsDedekindDomain.primesOverFinset	notation for a constant
+뇿	HasStrictFDerivAt	notation for a constant
+눀	Function.Surjective.forall	notation for a constant
+눁	Finsupp.degree	notation for a constant
+눂	Finset.sum_congr	notation for a constant
+눃	Finset.prod_range_add	notation for a constant
+누	Equiv.swap_apply_def	notation for a constant
+눅	ENNReal.tsum_prod	notation for a constant
+눆	ENNReal.ofReal_tsum_of_nonneg	notation for a constant
+눇	ENNReal.ofReal_prod_of_nonneg	notation for a constant
+눈	ENNReal.eq_inv_of_mul_eq_one_left	notation for a constant
+눉	Commute.left_comm	notation for a constant
+눊	AlgebraicGeometry.IsSeparated	notation for a constant
+눋	Algebra.TensorProduct.one_def	notation for a constant
+눌	AddSubgroup.relIndex_ker	notation for a constant
+눍	zpow_mul'	notation for a constant
+눎	mt	notation for a constant
+눏	image_eq_zero_of_notMem_tsupport	notation for a constant
+눐	ZMod.unitOfCoprime	notation for a constant
+눑	Subgroup.index_comap	notation for a constant
+눒	Subgroup.centralizer	notation for a constant
+눓	Sigma.mk	notation for a constant
+눔	Real.le_exp_log	notation for a constant
+눕	Polynomial.eval_map	notation for a constant
+눖	Matrix.det_one_sub_mul_comm	notation for a constant
+눗	Function.LeftInverse	notation for a constant
+눘	Finset.Ico	notation for a constant
+눙	ENNReal.tsum_set_const	notation for a constant
+눚	ENNReal.tsum_fiberwise	notation for a constant
+눛	DirectSum.of	notation for a constant
+눜	Complex.re_eq_add_conj	notation for a constant
+눝	AddCommGrpCat.mono_iff_injective	notation for a constant
+눞	sub_one_mul	notation for a constant
+눟	sub_ite	notation for a constant
+눠	norm_sub_le	notation for a constant
+눡	neg_eq_self	notation for a constant
+눢	mul_two	notation for a constant
+눣	mul_le_mul'	notation for a constant
+눤	mul_div_mul_comm	notation for a constant
+눥	measurable_measure_prodMk_right	notation for a constant
+눦	le_top	notation for a constant
+눧	ite_div	notation for a constant
+눨	intervalIntegral.integral_of_le	notation for a constant
+눩	innerSL	notation for a constant
+눪	iff_def	notation for a constant
+눫	geom_sum_eq	notation for a constant
+눬	finprod_eq_one_of_forall_eq_one	notation for a constant
+눭	eq_sub_of_add_eq	notation for a constant
+눮	div_mem	notation for a constant
+눯	abs_unit_intCast	notation for a constant
+눰	Units.map_injective	notation for a constant
+눱	Submodule.eq_starProjection_of_mem_of_inner_eq_zero	notation for a constant
+눲	Set.MapsTo.closure	notation for a constant
+눳	RingEquiv.ofBijective	notation for a constant
+눴	Real.rpow_nonneg	notation for a constant
+눵	Real.log_sqrt	notation for a constant
+눶	Real.log_le_self	notation for a constant
+눷	QuadraticAlgebra	notation for a constant
+눸	ProperSpace	notation for a constant
+눹	Prop.linearOrder	notation for a constant
+눺	PreTilt.untilt	notation for a constant
+눻	Pi.star_def	notation for a constant
+눼	Pi.evalAddMonoidHom	notation for a constant
+눽	OrthonormalBasis	notation for a constant
+눾	Option	notation for a constant
+눿	NumberField.RingOfIntegers.ext_iff	notation for a constant
+뉀	Ne.symm	notation for a constant
+뉁	Nat.sub_sub_self	notation for a constant
+뉂	MulDistribMulAction.toMonoidHom	notation for a constant
+뉃	MulAction.orbit	notation for a constant
+뉄	MonoidHom.mrange	notation for a constant
+뉅	MeasureTheory.Measure.prod_smul_left	notation for a constant
+뉆	Measurable.aestronglyMeasurable	notation for a constant
+뉇	Matrix.vandermonde	notation for a constant
+뉈	Matrix.mem_spectrum_of_isRoot_charpoly	notation for a constant
+뉉	IsUnit.unit	notation for a constant
+뉊	IsLocalization.Away	notation for a constant
+뉋	IsLocalRing.maximalIdeal_eq_bot	notation for a constant
+뉌	IsLinearMap	notation for a constant
+뉍	IntermediateField.adjoin	notation for a constant
+뉎	Ideal.span_le	notation for a constant
+뉏	Ideal.map_mk_eq_bot_of_le	notation for a constant
+뉐	Ideal.IsPrime	notation for a constant
+뉑	Finset.subset_univ	notation for a constant
+뉒	Finset.card_eq_sum_ones	notation for a constant
+뉓	FiniteField.frobeniusAlgHom	notation for a constant
+뉔	Fin.val	notation for a constant
+뉕	Fin.revPerm	notation for a constant
+뉖	EuclideanSpace.norm_eq	notation for a constant
+뉗	DoubleCoset.out_eq'	notation for a constant
+뉘	DivisibleBy	notation for a constant
+뉙	DifferentiableOn	notation for a constant
+뉚	CoeSort	notation for a constant
+뉛	CategoryTheory.forget	notation for a constant
+뉜	CategoryTheory.Over.forget	notation for a constant
+뉝	AlgHom.congr_fun	notation for a constant
+뉞	AlgEquiv.ext_iff	notation for a constant
+뉟	tendsto_exp_mul_div_rpow_atTop	notation for a constant
+뉠	padicValNat.eq_zero_of_not_dvd	notation for a constant
+뉡	WittVector.irreducible	notation for a constant
+뉢	Submodule.torsionBySet_span_singleton_eq	notation for a constant
+뉣	Real.exp_log	notation for a constant
+뉤	Polynomial.hom_eval₂	notation for a constant
+뉥	Polynomial.eval₂_map	notation for a constant
+뉦	NumberField.IsCMField.complexConj_ne_one	notation for a constant
+뉧	MvPolynomial.aeval_algebraMap_apply	notation for a constant
+뉨	MeasureTheory.Measure.prod_apply	notation for a constant
+뉩	Matrix.vecMulVec_mul	notation for a constant
+뉪	Matrix.toRows₁	notation for a constant
+뉫	Matrix.submatrix_submatrix	notation for a constant
+뉬	Matrix.posSemidef_vecMulVec_star_self	notation for a constant
+뉭	Matrix.one_mulVec	notation for a constant
+뉮	Matrix.mul_apply_eq_vecMul	notation for a constant
+뉯	Matrix.linearIndependent_rows_of_det_ne_zero	notation for a constant
+뉰	Finset.filter_not	notation for a constant
+뉱	Finite.of_injective	notation for a constant
+뉲	CategoryTheory.IsIso	notation for a constant
+뉳	pi_eq_sum_univ'	notation for a constant
+뉴	padicValNat.mul	notation for a constant
+뉵	norm_le_insert'	notation for a constant
+뉶	le_mul_inv_iff₀	notation for a constant
+뉷	le_iff_eq_or_lt	notation for a constant
+뉸	inv_mul_le_iff₀	notation for a constant
+뉹	inv_mul_eq_one₀	notation for a constant
+뉺	inner_sub_right	notation for a constant
+뉻	finprod_ne_zero	notation for a constant
+뉼	finCongr	notation for a constant
+뉽	div_self_le_one	notation for a constant
+뉾	and_comm	notation for a constant
+뉿	ZMod.invDFT_apply	notation for a constant
+늀	TensorProduct.tmul_add	notation for a constant
+늁	TensorProduct.AlgebraTensorModule.rTensor	notation for a constant
+늂	Set.ofPred_forall	notation for a constant
+늃	Real.rpow_sum_of_pos	notation for a constant
+늄	Real.le_norm_self	notation for a constant
+늅	Pi.mulSingle_apply	notation for a constant
+늆	Pi.basis	notation for a constant
+늇	Pi.apply_single	notation for a constant
+늈	MvPolynomial.rename_eq_aeval	notation for a constant
+늉	Multiset	notation for a constant
+늊	MulChar.ext_iff	notation for a constant
+늋	MonoidHom.toHomUnits	notation for a constant
+늌	MeasureTheory.setLIntegral_congr_fun	notation for a constant
+늍	MeasureTheory.setIntegral_eq_integral_of_ae_compl_eq_zero	notation for a constant
+늎	MeasureTheory.lintegral_indicator_le	notation for a constant
+늏	Matrix.mul_smul	notation for a constant
+느	Matrix.mulVec_diagonal	notation for a constant
+늑	Matrix.map_smul	notation for a constant
+늒	IsClopen	notation for a constant
+늓	Ideal.comap	notation for a constant
+는	Group.mulRight_bijective	notation for a constant
+늕	Fintype.prod_subtype_mul_prod_subtype	notation for a constant
+늖	Fintype.card_pi	notation for a constant
+늗	Fintype.card_fun	notation for a constant
+늘	Finset.image	notation for a constant
+늙	Finset.abs_prod	notation for a constant
+늚	ENNReal.mul_div_cancel_right'	notation for a constant
+늛	Disjoint	notation for a constant
+늜	ContinuousMap.evalCLM	notation for a constant
+늝	smul_div₀'	notation for a constant
+늞	one_le_two	notation for a constant
+늟	mul_sub_one	notation for a constant
+늠	mem_nonZeroDivisors_iff_left	notation for a constant
+늡	finrank_zero_iff_forall_zero	notation for a constant
+늢	eq_ite_iff	notation for a constant
+늣	eq_div_iff	notation for a constant
+늤	StrictAnti	notation for a constant
+능	Real.pow_le_iff_le_log	notation for a constant
+늦	Real.Gamma	notation for a constant
+늧	MvPolynomial.eval_rename	notation for a constant
+늨	MulSemiringAction.toAlgEquiv	notation for a constant
+늩	Module.IsTorsionBy.module	notation for a constant
+늪	IsUnramifiedAtInfinitePlaces	notation for a constant
+늫	IsUnit.pow	notation for a constant
+늬	IsIntegral.of_finite	notation for a constant
+늭	IsGalois.card_aut_eq_finrank	notation for a constant
+늮	IsConnected	notation for a constant
+늯	Group.isUnit	notation for a constant
+늰	Function.surjective_id	notation for a constant
+늱	Equiv.piCongrRight	notation for a constant
+늲	Eq	notation for a constant
+늳	ENNReal.mul_lt_top	notation for a constant
+늴	CommAlgCat.of	notation for a constant
+늵	ClassGroup	notation for a constant
+늶	CategoryTheory.forget₂	notation for a constant
+늷	CategoryTheory.Category.comp_id	notation for a constant
+늸	Algebra.algebraMap_ofSubring	notation for a constant
+늹	Algebra.FiniteType	notation for a constant
+늺	tsum_eq_single	notation for a constant
+늻	sub_sub_cancel	notation for a constant
+늼	one_le_sq_iff₀	notation for a constant
+늽	mul_nonneg_iff	notation for a constant
+늾	map_mul_eq_one	notation for a constant
+늿	inv_mul_le_one	notation for a constant
+닀	inv_mul_cancel	notation for a constant
+닁	imp_iff_not_or	notation for a constant
+닂	finprod_nonneg	notation for a constant
+닃	ZLattice.summable_norm_rpow	notation for a constant
+닄	Valued.isOpen_integer	notation for a constant
+닅	Units.eq_inv_mul_iff_mul_eq	notation for a constant
+닆	Unitary.mem_iff	notation for a constant
+닇	TrivSqZeroExt.isUnit_iff_isUnit_fst	notation for a constant
+니	Submodule.span_mul_span	notation for a constant
+닉	Submodule.map	notation for a constant
+닊	SetLike.mul_mem_graded	notation for a constant
+닋	Set.range_unique	notation for a constant
+닌	Set.finsetSum_mem_finsetSum	notation for a constant
+닍	Set.Iic	notation for a constant
+닎	Real.Gamma_nat_eq_factorial	notation for a constant
+닏	QuotientAddGroup.eq_iff_sub_mem	notation for a constant
+닐	Quotient.congr	notation for a constant
+닑	NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT	notation for a constant
+닒	NormedField.toAbsoluteValue	notation for a constant
+닓	Nonempty.intro	notation for a constant
+닔	Nat.pow_sub_one_dvd_pow_sub_one	notation for a constant
+닕	Nat.gcd_eq_right	notation for a constant
+닖	Nat.factorial_le	notation for a constant
+닗	NNRat.smul_def	notation for a constant
+님	MonoidAlgebra.lhom_ext'_iff	notation for a constant
+닙	ModuleCat.ofHom	notation for a constant
+닚	MeasureTheory.integral_smul_measure	notation for a constant
+닛	MeasurableMul₂	notation for a constant
+닜	Matrix.mul_sub	notation for a constant
+닝	Matrix.mul_adjugate	notation for a constant
+닞	Matrix.add_mul	notation for a constant
+닟	LinearMap.charpoly_monic	notation for a constant
+닠	Lagrange.basis	notation for a constant
+닡	Ioc_mem_nhdsGT	notation for a constant
+닢	Ideal.exists_pow_le_of_le_radical_of_fg	notation for a constant
+닣	Ideal.eq_top_iff_one	notation for a constant
+다	Fintype.prod_fiberwise	notation for a constant
+닥	Finset.card_finsuppAntidiag_nat_eq_choose	notation for a constant
+닦	Fin.sum_univ_add	notation for a constant
+닧	Fin.castLE_injective	notation for a constant
+단	ENNReal.toReal_eq_zero_iff	notation for a constant
+닩	ENNReal.mul_ne_top	notation for a constant
+닪	Complex.ofReal_pow	notation for a constant
+닫	ClassGroup.mk0_eq_one_iff	notation for a constant
+달	AlgHom.pi	notation for a constant
+닭	AddGroup.addRight_bijective	notation for a constant
+닮	trace_eq_sum_automorphisms	notation for a constant
+닯	riemannZeta_eq_inv_sub_mul	notation for a constant
+닰	neg_le_neg	notation for a constant
+닱	mellin	notation for a constant
+닲	mapClusterPt_one_atTop_pow	notation for a constant
+닳	isUnit_of_mul_isUnit_right	notation for a constant
+담	isClosed_of_closure_subset	notation for a constant
+답	divisibleByOfSMulRightSurj	notation for a constant
+닶	UniformContinuousConstSMul	notation for a constant
+닷	Subgroup.relIndex_mul_index	notation for a constant
+닸	Set.toFinite	notation for a constant
+당	RCLike.enorm_conj	notation for a constant
+닺	Polynomial.scaleRoots_eval_mul	notation for a constant
+닻	Polynomial.mapRingHom	notation for a constant
+닼	Polynomial.aeval_eq_sum_range'	notation for a constant
+닽	Polynomial.aeval_comp	notation for a constant
+닾	PadicComplex.norm_extends'	notation for a constant
+닿	MeasureTheory.lintegral_mono	notation for a constant
+대	Matrix.toSquareBlockProp	notation for a constant
+댁	Matrix.posSemidef_conjTranspose_mul_self	notation for a constant
+댂	Matrix.mul_kronecker_mul	notation for a constant
+댃	Matrix.mulVecLin	notation for a constant
+댄	Matrix.inv_mulVec_eq_vec	notation for a constant
+댅	LinearMap.restrict	notation for a constant
+댆	Function.leftInverse_invFun	notation for a constant
+댇	Fintype.card_ne_zero	notation for a constant
+댈	Finsupp.prod_fintype	notation for a constant
+댉	Filter.mem_atTop	notation for a constant
+댊	Dist.dist	notation for a constant
+댋	ContinuousLinearMap.le_opENorm	notation for a constant
+댌	AlgCat	notation for a constant
+댍	zpow_natCast_sub_natCast₀	notation for a constant
+댎	zero_le	notation for a constant
+댏	sub_div	notation for a constant
+댐	smul_mul_smul	notation for a constant
+댑	pow_eq_one_iff_of_coprime	notation for a constant
+댒	neg_one_eq_one_iff	notation for a constant
+댓	mul_le_mul_of_nonneg_left	notation for a constant
+댔	mul_inv	notation for a constant
+댕	measurable_id	notation for a constant
+댖	iInf_le	notation for a constant
+댗	forall_congr'	notation for a constant
+댘	finsum_nonneg	notation for a constant
+댙	finRotate	notation for a constant
+댚	enorm_mul	notation for a constant
+댛	dvd_add_right	notation for a constant
+댜	and_assoc	notation for a constant
+댝	add_sq_le	notation for a constant
+댞	add_pos	notation for a constant
+댟	ZSpan.fundamentalDomain_measurableSet	notation for a constant
+댠	Units.val_mul	notation for a constant
+댡	TensorProduct.CompatibleSMul.of_algebraMap_surjective	notation for a constant
+댢	Submodule.ideal_span_singleton_smul	notation for a constant
+댣	Submodule.Quotient.forall	notation for a constant
+댤	Subgroup.quotient_finite_of_isOpen	notation for a constant
+댥	Ring.eq_mul_inverse_iff_mul_eq	notation for a constant
+댦	QuotientGroup.mk_mul_of_mem	notation for a constant
+댧	Quot.lift	notation for a constant
+댨	Prod.star_def	notation for a constant
+댩	PowerSeries.smul_eq_C_mul	notation for a constant
+댪	NonUnitalStarAlgHom.norm_apply_le	notation for a constant
+댫	MvPowerSeries.coeff_apply	notation for a constant
+댬	Multiset.toFinset_card_le	notation for a constant
+댭	MulSemiringAction.toRingHom_apply	notation for a constant
+댮	MulAction.compHom	notation for a constant
+댯	MeasureTheory.volume_preserving_pi	notation for a constant
+댰	LinearMap.trace_eq_sum_inner	notation for a constant
+댱	LinearMap.rangeRestrict	notation for a constant
+댲	LinearMap.GeneralLinearGroup.toLinearEquiv	notation for a constant
+댳	LinearEquiv.symm_apply_eq	notation for a constant
+댴	IsPrecomplete	notation for a constant
+댵	IsLocalRing.surjective_units_map_of_local_ringHom	notation for a constant
+댶	IsAdic.isAdicComplete_iff	notation for a constant
+댷	Ideal.ext_iff	notation for a constant
+댸	Ideal.LiesOver.mk	notation for a constant
+댹	Function.diag	notation for a constant
+댺	Function.IsFixedPt	notation for a constant
+댻	FractionalIdeal.mem_inv_iff	notation for a constant
+댼	Fintype.card_prod	notation for a constant
+댽	Finsupp.ext	notation for a constant
+댾	Finset.prod_ite_zero	notation for a constant
+댿	Equiv.toIso	notation for a constant
+덀	ENNReal.le_div_iff_mul_le	notation for a constant
+덁	Complex.re	notation for a constant
+덂	CategoryTheory.Mono	notation for a constant
+덃	AlgebraicGeometry.Flat	notation for a constant
+덄	AddSubgroup.quotient_finite_of_isOpen	notation for a constant
+덅	AddChar.map_zsmul_eq_zpow	notation for a constant
+덆	jacobiSym.legendreSym.to_jacobiSym	notation for a constant
+덇	ZMod.val_add	notation for a constant
+덈	WittVector.mem_span_p_pow_iff_le_coeff_eq_zero	notation for a constant
+덉	Submodule.map_comap_eq	notation for a constant
+덊	Submodule.cardQuot_apply	notation for a constant
+덋	Real.pow_div_factorial_le_exp	notation for a constant
+덌	Nat.ordProj_mul_ordCompl_eq_self	notation for a constant
+덍	MvPolynomial.C_mul_X_eq_monomial	notation for a constant
+덎	MulActionSemiHomClass.map_smulₛₗ	notation for a constant
+덏	Module.End.maxGenEigenspace	notation for a constant
+덐	Module.Basis.ofEquivFun	notation for a constant
+덑	MeasureTheory.Measure.haar	notation for a constant
+덒	MeasurableSingletonClass	notation for a constant
+덓	Matrix.vecMul_smul	notation for a constant
+더	Matrix.trace_eq_neg_charpoly_nextCoeff	notation for a constant
+덕	Matrix.mulVec	notation for a constant
+덖	LinearMap.quotKerEquivOfSurjective	notation for a constant
+덗	IsTopologicalGroup.continuous_conj	notation for a constant
+던	IsStarProjection.norm_le	notation for a constant
+덙	IsFractionRing.injective	notation for a constant
+덚	Fintype.card_eq_sum_ones	notation for a constant
+덛	Finset.sum_nonneg'	notation for a constant
+덜	Finset.sum_filter_of_ne	notation for a constant
+덝	Finset.filter_lt_eq_Ioi	notation for a constant
+덞	Finset.filter_ge_eq_Iic	notation for a constant
+덟	Finite.isField_of_domain	notation for a constant
+덠	Fin.succ	notation for a constant
+덡	Fin.init	notation for a constant
+덢	ENat.add_le_add_iff_left	notation for a constant
+덣	ContinuousMultilinearMap	notation for a constant
+덤	CharP.isUnit_natCast_iff	notation for a constant
+덥	AdicCompletion.map	notation for a constant
+덦	sum_apply	notation for a constant
+덧	sub_one_dvd_pow_sub_one	notation for a constant
+덨	sub_add_eq_sub_sub_swap	notation for a constant
+덩	mul_comm_div	notation for a constant
+덪	mulLinearMap	notation for a constant
+덫	map_rat_smul	notation for a constant
+덬	le_of_not_ge	notation for a constant
+덭	le_max_right	notation for a constant
+덮	inner_smul_left_eq_smul	notation for a constant
+덯	continuous_discrete_rng	notation for a constant
+데	ValuationRing.valuation	notation for a constant
+덱	Units.isUnit	notation for a constant
+덲	TrivSqZeroExt.ext	notation for a constant
+덳	Submonoid.mem_units_iff	notation for a constant
+덴	Submodule.mem_span_singleton_self	notation for a constant
+덵	Submodule.map_top	notation for a constant
+덶	Submodule.fg_span_singleton	notation for a constant
+덷	Subgroup.map_subgroupOf_eq_of_le	notation for a constant
+델	Ring.inverse_mul_cancel	notation for a constant
+덹	Ring.HasFiniteQuotients	notation for a constant
+덺	Prod.mk_right_injective	notation for a constant
+덻	PartialOrder	notation for a constant
+덼	Not.imp_symm	notation for a constant
+덽	Nat.two_le_iff	notation for a constant
+덾	Nat.pow_right_injective	notation for a constant
+덿	Nat.dvd_iff_mod_eq_zero	notation for a constant
+뎀	MeasureTheory.lintegral_map_equiv	notation for a constant
+뎁	MeasureTheory.ae_map_iff	notation for a constant
+뎂	MaximalSpectrum.asIdeal	notation for a constant
+뎃	Matrix.l2_opNorm_conjTranspose	notation for a constant
+뎄	LinearMap.range	notation for a constant
+뎅	LinearMap.quotKerEquivRange	notation for a constant
+뎆	IsStarNormal	notation for a constant
+뎇	Int.natAbs_mul	notation for a constant
+뎈	Ideal.torsionOf	notation for a constant
+뎉	Ideal.Quotient.mkₐ	notation for a constant
+뎊	HasDerivAt.continuousOn	notation for a constant
+뎋	Function.star_sumElim	notation for a constant
+뎌	Finsupp.weight_apply	notation for a constant
+뎍	Finsupp.linearCombination_apply	notation for a constant
+뎎	Equiv.sigmaFiberEquiv	notation for a constant
+뎏	ENNReal.ofReal_le_ofReal	notation for a constant
+뎐	DomMulAct.mk	notation for a constant
+뎑	DFunLike.coe	notation for a constant
+뎒	ContinuousLinearMap.mulLeftRight	notation for a constant
+뎓	CommRingCat.hom_ext_iff	notation for a constant
+뎔	CategoryTheory.Hom.zero_def	notation for a constant
+뎕	AddSubmonoid	notation for a constant
+뎖	star_inj	notation for a constant
+뎗	prime_dvd_prime_iff_eq	notation for a constant
+뎘	norm_inv	notation for a constant
+뎙	mul_lt_one_of_lt_of_le	notation for a constant
+뎚	mul_lt_of_le_one_of_lt	notation for a constant
+뎛	mul_le_of_le_one_right	notation for a constant
+뎜	mul_le_of_le_one_left'	notation for a constant
+뎝	lt_asymm	notation for a constant
+뎞	linearIndependent_fin2	notation for a constant
+뎟	le_mul_of_one_le_right	notation for a constant
+뎠	le_add_of_nonneg_right	notation for a constant
+뎡	gaussSum	notation for a constant
+뎢	eq_neg_iff_add_eq_zero	notation for a constant
+뎣	add_zero	notation for a constant
+뎤	add_eq_zero_iff_neg_eq	notation for a constant
+뎥	Zero	notation for a constant
+뎦	Submodule.mem_singleton_set_smul	notation for a constant
+뎧	Submodule.map_mono	notation for a constant
+뎨	Subgroup.isOpen_mono	notation for a constant
+뎩	Subalgebra.toSubmodule	notation for a constant
+뎪	Real.sqrt_prod	notation for a constant
+뎫	Real.inv_rpow	notation for a constant
+뎬	Quotient.eq_mk_iff_out	notation for a constant
+뎭	Quotient	notation for a constant
+뎮	PowerSeries.subst_comp_subst_apply	notation for a constant
+뎯	PiLp.ext	notation for a constant
+뎰	Nat.factorial_mul_ascFactorial	notation for a constant
+뎱	Multiset.range	notation for a constant
+뎲	MulEquiv.symm_apply_eq	notation for a constant
+뎳	MeasureTheory.integral_fintype_prod_volume_eq_prod	notation for a constant
+뎴	Matrix.updateRow_apply	notation for a constant
+뎵	Matrix.updateCol_apply	notation for a constant
+뎶	Matrix.reindexAlgEquiv	notation for a constant
+뎷	Matrix.range_mulVecLin	notation for a constant
+뎸	Matrix.charpoly_toLin'	notation for a constant
+뎹	LinearMap.toMatrixAlgEquiv_apply	notation for a constant
+뎺	LinearMap.ker_comp	notation for a constant
+뎻	IsLocalization.map_map	notation for a constant
+뎼	IsLocalization.Away.liftAlgHom	notation for a constant
+뎽	IsCyclic	notation for a constant
+뎾	Int.cast	notation for a constant
+뎿	Ideal.span_singleton_mul_left_unit	notation for a constant
+돀	Ideal.IsPrime.pow_le_iff	notation for a constant
+돁	FirstCountableTopology	notation for a constant
+돂	Fintype.prod_eq_mul_prod_compl	notation for a constant
+돃	Finset.sum_Ico_reflect	notation for a constant
+도	Finite.card_subtype_le	notation for a constant
+독	DirichletCharacter.LFunction_changeLevel	notation for a constant
+돆	CategoryTheory.Arrow.leftToRight	notation for a constant
+돇	BddAbove	notation for a constant
+돈	tsub_add_cancel_of_le	notation for a constant
+돉	sub_le_self	notation for a constant
+돊	starL'	notation for a constant
+돋	right_ne_zero_of_smul	notation for a constant
+돌	pow_right_strictMono₀	notation for a constant
+돍	pow_ne_zero	notation for a constant
+돎	pow_lt_pow_iff_right₀	notation for a constant
+돏	powMulEquiv	notation for a constant
+돐	padicValInt	notation for a constant
+돑	orderOf_pos	notation for a constant
+돒	one_sub_mul	notation for a constant
+돓	norm_nonneg	notation for a constant
+돔	norm_add_le	notation for a constant
+돕	mul_one_div	notation for a constant
+돖	mul_le_one₀	notation for a constant
+돗	mul_inv_le_one_of_le₀	notation for a constant
+돘	mul_eq_one_iff_eq_inv	notation for a constant
+동	mul_dvd_mul_iff_right	notation for a constant
+돚	minpoly.monic	notation for a constant
+돛	map_mul_left_nhds_one	notation for a constant
+돜	map_eq_zero	notation for a constant
+돝	map_dvd_iff	notation for a constant
+돞	linearIndependent_iff	notation for a constant
+돟	le_self_pow	notation for a constant
+돠	le_mul_of_one_le_left	notation for a constant
+돡	le_max_left	notation for a constant
+돢	isRegular_iff_ne_zero	notation for a constant
+돣	isCompact_pi_infinite	notation for a constant
+돤	inv_mul_eq_iff_eq_mul	notation for a constant
+돥	inv_mem_iff	notation for a constant
+돦	galois_poly_separable	notation for a constant
+돧	eq_inv_mul_iff_mul_eq	notation for a constant
+돨	div_sub_one	notation for a constant
+돩	div_mul_cancel_of_imp	notation for a constant
+돪	differentIdeal_ne_bot	notation for a constant
+돫	associated_of_dvd_dvd	notation for a constant
+돬	algebraMap.smul	notation for a constant
+돭	ZMod.val_lt	notation for a constant
+돮	ValuationRing.cond	notation for a constant
+돯	Units.mul_inv_eq_iff_eq_mul	notation for a constant
+돰	Sum.inr_injective	notation for a constant
+돱	Submodule.sub_mem_iff_left	notation for a constant
+돲	Subgroup.mul_mem_sup	notation for a constant
+돳	Sigma.subtype_ext_iff	notation for a constant
+돴	Set.inter_def	notation for a constant
+돵	Set.Ioc	notation for a constant
+돶	SemidirectProduct.map	notation for a constant
+돷	SMulMemClass.smul_mem	notation for a constant
+돸	RingHom.ext	notation for a constant
+돹	QuotientGroup.map	notation for a constant
+돺	Quotient.eq	notation for a constant
+돻	Pi.add_comp	notation for a constant
+돼	Orthonormal	notation for a constant
+돽	OrthogonalIdempotents	notation for a constant
+돾	OrderDual.toDual	notation for a constant
+돿	Or.imp	notation for a constant
+됀	Nat.factorial_ne_zero	notation for a constant
+됁	Nat.cast_prod	notation for a constant
+됂	Multiset.countP_cons	notation for a constant
+됃	MonoidAlgebra.one_def	notation for a constant
+됄	MeasureTheory.withDensity_apply'	notation for a constant
+됅	MeasureTheory.Measure.prod_apply_symm	notation for a constant
+됆	Matrix.mulVec_neg	notation for a constant
+됇	LowerSemicontinuousAt	notation for a constant
+됈	LinearMap.equivOfDetNeZero	notation for a constant
+됉	LinearMap.det_pi	notation for a constant
+됊	LinearMap.codRestrict	notation for a constant
+됋	LinearEquiv.ofInjective	notation for a constant
+됌	LinearEquiv.ofFinrankEq	notation for a constant
+됍	Lagrange.interpolate	notation for a constant
+됎	IsIntegralClosure.mk'	notation for a constant
+됏	InvImage.wf	notation for a constant
+됐	Ideal.under	notation for a constant
+됑	Function.injective_id	notation for a constant
+됒	Function.comp_update	notation for a constant
+됓	Fintype.sum_pow	notation for a constant
+됔	Fintype.sum_mul_sum	notation for a constant
+됕	Fintype.card_sum	notation for a constant
+됖	Finset.sum_attach	notation for a constant
+됗	Finset.disjoint_right	notation for a constant
+되	Fin.ext_iff	notation for a constant
+됙	Fin.consEquiv	notation for a constant
+됚	Fin.castAdd	notation for a constant
+됛	Filter	notation for a constant
+된	DecidableEq	notation for a constant
+됝	Complex.norm_of_nonneg'	notation for a constant
+됞	Complex.cpow_neg	notation for a constant
+됟	Algebra.cast	notation for a constant
+될	Algebra.algHom	notation for a constant
+됡	Algebra.Etale	notation for a constant
+됢	AddSubgroup.mem_addSubgroupOf	notation for a constant
+됣	AddSubgroup.inclusion	notation for a constant
+됤	unitInterval.div_mem	notation for a constant
+됥	tsum_subtype_support	notation for a constant
+됦	smul_right_injective	notation for a constant
+됧	smul_left_cancel_iff	notation for a constant
+됨	norm_le_add_norm_add	notation for a constant
+됩	left_ne_zero_of_smul	notation for a constant
+됪	isUnit_of_invertible	notation for a constant
+됫	eq_of_mul_inv_eq_one	notation for a constant
+됬	eq_mul_of_mul_inv_eq	notation for a constant
+됭	enorm_le_iff_norm_le	notation for a constant
+됮	dvd_sub	notation for a constant
+됯	deriv_comp_const_sub	notation for a constant
+됰	continuous_const_mul	notation for a constant
+됱	commAlgCatEquivUnder	notation for a constant
+됲	abs_norm_sub_norm_le	notation for a constant
+됳	Submodule.eq_bot_iff	notation for a constant
+됴	Subgroup.mem_pi	notation for a constant
+됵	Set.apply_rangeSplitting	notation for a constant
+됶	Real.one_sub_inv_le_log_of_pos	notation for a constant
+됷	Polynomial.nodup_roots	notation for a constant
+됸	PadicInt.toZMod	notation for a constant
+됹	Norm.norm	notation for a constant
+됺	Nat.primeFactors_pow	notation for a constant
+됻	Nat.cast_add_one_ne_zero	notation for a constant
+됼	Nat.add_mul_div_left	notation for a constant
+됽	MvPolynomial.ext_iff	notation for a constant
+됾	MvPolynomial.aeval_eq_eval₂Hom	notation for a constant
+됿	MvPolynomial.aeval_def	notation for a constant
+둀	MonoidHom.comp_apply	notation for a constant
+둁	MeasureTheory.measure_mono	notation for a constant
+둂	MeasureTheory.measurePreserving_sumPiEquivProdPi	notation for a constant
+둃	Matrix.submatrix_smul	notation for a constant
+둄	Matrix.star_dotProduct_gram_mulVec	notation for a constant
+둅	Matrix.mulVec_injective_iff_isUnit	notation for a constant
+둆	Matrix.fromBlocks_neg	notation for a constant
+둇	Matrix.diagonalAlgHom	notation for a constant
+둈	Matrix.blockDiagonal'	notation for a constant
+둉	LinearMap.normDet_eq_zero_iff_ker_ne_bot	notation for a constant
+둊	Finset.sum_eq_single_of_mem	notation for a constant
+둋	Finset.range_add_one	notation for a constant
+둌	Finset.prod_fiberwise	notation for a constant
+둍	Finset.Ioo	notation for a constant
+둎	Equiv.subtypeSubtypeEquivSubtype	notation for a constant
+둏	ENNReal.coe_lt_top	notation for a constant
+두	CategoryTheory.Over.mapPullbackAdj	notation for a constant
+둑	AlgebraicIndependent	notation for a constant
+둒	AddMonoidAlgebra.map	notation for a constant
+둓	zpowersHom	notation for a constant
+둔	tsum_image	notation for a constant
+둕	tendsto_nhds_unique	notation for a constant
+둖	sup_le_sup	notation for a constant
+둗	sup_inf_assoc_of_le	notation for a constant
+둘	pow_two	notation for a constant
+둙	pos_of_mul_pos_left	notation for a constant
+둚	one_div	notation for a constant
+둛	ne_bot_of_le_ne_bot	notation for a constant
+둜	mul_right_injective	notation for a constant
+둝	mul_pos	notation for a constant
+둞	min_def	notation for a constant
+둟	map_neg	notation for a constant
+둠	iteratedDeriv_succ'	notation for a constant
+둡	ite_sub	notation for a constant
+둢	ite_nonneg	notation for a constant
+둣	inv_inv	notation for a constant
+둤	dvd_rfl	notation for a constant
+둥	div_eq_one	notation for a constant
+둦	add_rotate	notation for a constant
+둧	add_le_add	notation for a constant
+둨	addOrderOf	notation for a constant
+둩	WellFoundedLT.fix	notation for a constant
+둪	TensorProduct.smul_tmul	notation for a constant
+둫	Subtype.mk.inj	notation for a constant
+둬	Subring.centralizer	notation for a constant
+둭	StarModule	notation for a constant
+둮	SemidirectProduct.rightHom_surjective	notation for a constant
+둯	Ring.lie_def	notation for a constant
+둰	Representation.invariants	notation for a constant
+둱	QuotientGroup.mk'	notation for a constant
+둲	PrimeSpectrum.basicOpen	notation for a constant
+둳	PowerSeries.coeff_X_pow_mul'	notation for a constant
+둴	Pi.inv_def	notation for a constant
+둵	Nat.cast_inv_le_one	notation for a constant
+둶	Nat.cast_choose_two	notation for a constant
+둷	MvPolynomial.monomial_single_add	notation for a constant
+둸	MulChar.pow_apply'	notation for a constant
+둹	MulAction.bijective	notation for a constant
+둺	MeasureTheory.withDensity_apply	notation for a constant
+둻	Matrix.vecMul_injective_of_isUnit	notation for a constant
+둼	Matrix.sum_mulVec	notation for a constant
+둽	Matrix.isUnit_det_of_left_inverse	notation for a constant
+둾	Matrix.det_eq_prod_roots_charpoly	notation for a constant
+둿	LinearMap.ker_eq_bot	notation for a constant
+뒀	LinearMap.id	notation for a constant
+뒁	LinearMap.BilinForm	notation for a constant
+뒂	IsZLattice	notation for a constant
+뒃	IsNilpotent.map_iff	notation for a constant
+뒄	IsLocalization.algHom_ext	notation for a constant
+뒅	Invertible	notation for a constant
+뒆	Int.units_eq_one_or	notation for a constant
+뒇	Fintype.sum_eq_zero	notation for a constant
+뒈	Equiv.piCurry	notation for a constant
+뒉	ENNReal.toReal_sum	notation for a constant
+뒊	ENNReal.mul_lt_top_iff	notation for a constant
+뒋	DFunLike.dite_apply	notation for a constant
+뒌	ContinuousLinearEquiv.equivOfRightInverse	notation for a constant
+뒍	Complex.im_le_norm	notation for a constant
+뒎	CategoryTheory.Subfunctor.ι	notation for a constant
+뒏	CategoryTheory.Subfunctor.fromPreimage	notation for a constant
+뒐	Bornology.IsBounded	notation for a constant
+뒑	AlgebraicGeometry.IsLocallyNoetherian	notation for a constant
+뒒	AddSubgroup.subtype	notation for a constant
+뒓	AddMonoidAlgebra.of	notation for a constant
+뒔	summable_of_sum_le	notation for a constant
+뒕	squarefree_mul_iff	notation for a constant
+뒖	norm_inner_le_norm	notation for a constant
+뒗	natCast_mem	notation for a constant
+뒘	mul_right_eq_self₀	notation for a constant
+뒙	mul_div_right_comm	notation for a constant
+뒚	le_add_left	notation for a constant
+뒛	isUnit_of_dvd_unit	notation for a constant
+뒜	isAdicComplete_iff	notation for a constant
+뒝	eq_sub_iff_add_eq'	notation for a constant
+뒞	eq_star_of_eq_star	notation for a constant
+뒟	edist_eq_enorm_sub	notation for a constant
+뒠	Valuation.norm_def	notation for a constant
+뒡	TrivSqZeroExt.algebraMap_eq_inl'	notation for a constant
+뒢	Subtype.prop	notation for a constant
+뒣	Submodule.pointwise_smul_def	notation for a constant
+뒤	Subgroup.map_subtype_le	notation for a constant
+뒥	Subgroup.FiniteIndex.mk	notation for a constant
+뒦	Set.image_eq_range	notation for a constant
+뒧	Set.Icc_subset_Icc	notation for a constant
+뒨	Ring.inverse_star	notation for a constant
+뒩	Real.sqrt_le_sqrt	notation for a constant
+뒪	Prod.snd_mul	notation for a constant
+뒫	Polynomial.monomial	notation for a constant
+뒬	Polynomial.coeff_zero_prod	notation for a constant
+뒭	NumberField.ComplexEmbedding.lift	notation for a constant
+뒮	NeZero.of_pos	notation for a constant
+뒯	Nat.sub_add_cancel	notation for a constant
+뒰	Nat.one_le_iff_ne_zero	notation for a constant
+뒱	Multiset.map_nsmul	notation for a constant
+뒲	Module.End.pow_apply	notation for a constant
+뒳	Module.End.eigenspaces_iSupIndep	notation for a constant
+뒴	Matrix.vecMul_vecMul	notation for a constant
+뒵	Matrix.vecMul_mulVec	notation for a constant
+뒶	Matrix.vecCons	notation for a constant
+뒷	Matrix.toRows₂	notation for a constant
+뒸	Matrix.submatrix_one	notation for a constant
+뒹	Matrix.mul_left_injective_of_inv	notation for a constant
+뒺	Matrix.col	notation for a constant
+뒻	Matrix.coe_units_inv	notation for a constant
+뒼	LinearMap.adjoint_inner_left	notation for a constant
+뒽	Ideal.ResidueField.liftₐ	notation for a constant
+뒾	Fintype.prod_boole	notation for a constant
+뒿	Finset.sum_range_sub	notation for a constant
+듀	Finset.sum_range_add	notation for a constant
+듁	Finset.prod_le_prod₀	notation for a constant
+듂	Finset.prod_eq_prod_Ico_succ_bot	notation for a constant
+듃	Finset.filter_filter	notation for a constant
+듄	ENNReal.lintegral_mul_le_Lp_mul_Lq	notation for a constant
+듅	DFunLike.congr_fun	notation for a constant
+듆	CommMonoid.torsion	notation for a constant
+듇	CategoryTheory.injective_of_mono	notation for a constant
+듈	CStarRing.norm_self_mul_star	notation for a constant
+듉	Algebra.norm_complex_apply	notation for a constant
+듊	Algebra.adjoin	notation for a constant
+듋	zorn_le_nonempty₀	notation for a constant
+듌	two_mul_le_add_sq	notation for a constant
+듍	sub_eq_zero_of_eq	notation for a constant
+듎	sub_eq_of_eq_add'	notation for a constant
+듏	sq_eq_sq₀	notation for a constant
+듐	smul_zero	notation for a constant
+듑	pow_lt_pow_right₀	notation for a constant
+듒	nsmulAddMonoidHom	notation for a constant
+듓	norm_star	notation for a constant
+듔	ne_zero_of_eq_one	notation for a constant
+듕	mul_max_of_nonneg	notation for a constant
+듖	mul_div_left_comm	notation for a constant
+듗	mul_comm'	notation for a constant
+듘	measurableSet_Ioi	notation for a constant
+듙	map_multiset_prod	notation for a constant
+듚	lt_top_iff_ne_top	notation for a constant
+듛	le_sub_iff_add_le	notation for a constant
+드	le_iff_exists_add	notation for a constant
+득	isUnit_of_dvd_one	notation for a constant
+듞	isCompact_univ_pi	notation for a constant
+듟	inv_eq_iff_eq_inv	notation for a constant
+든	inv_anti₀	notation for a constant
+듡	gaussSum_one_left	notation for a constant
+듢	fintypeOrInfinite	notation for a constant
+듣	eq_tsub_of_add_eq	notation for a constant
+들	eq_of_zero_eq_one	notation for a constant
+듥	emultiplicity_mul	notation for a constant
+듦	div_le_of_le_mul₀	notation for a constant
+듧	div_eq_iff_eq_mul	notation for a constant
+듨	continuous_pi_iff	notation for a constant
+듩	circleMap	notation for a constant
+듪	add_eq_of_eq_sub'	notation for a constant
+듫	WithZero.log_le_iff_le_exp	notation for a constant
+듬	Unique.eq_default	notation for a constant
+듭	TensorProduct.lid	notation for a constant
+듮	Submodule.eq_top_iff_forall_basis_mem	notation for a constant
+듯	SigmaCompactSpace	notation for a constant
+듰	Sigma.subtype_ext	notation for a constant
+등	Real.pi_nonneg	notation for a constant
+듲	Real.le_log_iff_exp_le	notation for a constant
+듳	Real.fourierChar_apply	notation for a constant
+듴	Rat.castHom	notation for a constant
+듵	QuotientGroup.kerLift_injective	notation for a constant
+듶	Quotient.sound	notation for a constant
+듷	Prod.map_comp_map	notation for a constant
+듸	PowerSeries.subst_zero_eq_C_constantCoeff	notation for a constant
+듹	PowerSeries.map_subst	notation for a constant
+듺	PowerSeries.HasSubst	notation for a constant
+듻	One	notation for a constant
+듼	NumberField.InfinitePlace.nrComplexPlaces	notation for a constant
+듽	NormedSpace.exp	notation for a constant
+듾	Ne.isUnit	notation for a constant
+듿	Nat.succ_le_iff	notation for a constant
+딀	Nat.pow_right_inj	notation for a constant
+딁	Nat.add_sub_assoc	notation for a constant
+딂	MvPowerSeries.rescale_eq_subst	notation for a constant
+딃	MvPowerSeries.pderiv	notation for a constant
+딄	MvPowerSeries.coeff_mul	notation for a constant
+딅	Multiset.map_bind	notation for a constant
+딆	MonoidHom.ext_iff	notation for a constant
+딇	MeasureTheory.Measure.dense_of_ae	notation for a constant
+딈	Matrix.toLinearEquivRight'OfInv	notation for a constant
+딉	Matrix.det_of_isUpperTriangular	notation for a constant
+딊	LinearMap.range_compLeft	notation for a constant
+딋	LinearMap.lTensor_inj_iff_rTensor_inj	notation for a constant
+딌	LinearMap.GeneralLinearGroup.congrLinearEquiv	notation for a constant
+딍	IsLocalization.Away.isUnit_of_dvd	notation for a constant
+딎	IsLocalRing.le_maximalIdeal	notation for a constant
+딏	IsGalois.integral	notation for a constant
+딐	IsFractionRing.mulSemiringAction	notation for a constant
+딑	Ideal.le_of_dvd	notation for a constant
+딒	Ideal.ker_le_comap	notation for a constant
+딓	Ideal.Quotient.eq	notation for a constant
+디	Ideal.IsMaximal	notation for a constant
+딕	HenselianRing.jac	notation for a constant
+딖	Group.mulLeft_bijective	notation for a constant
+딗	FreeCommRing.lift	notation for a constant
+딘	Finsupp.mapDomain	notation for a constant
+딙	Finset.sum_update_of_mem	notation for a constant
+딚	Finset.sum_subset_zero_on_sdiff	notation for a constant
+딛	Fin.sum_univ_four	notation for a constant
+딜	Fin.natAdd	notation for a constant
+딝	Fin.castLEEmb	notation for a constant
+딞	ExteriorAlgebra.ι	notation for a constant
+딟	Equiv.swap_apply_eq_iff	notation for a constant
+딠	Equiv.piComm	notation for a constant
+딡	Equiv.inv	notation for a constant
+딢	Dvd.dvd.mul_right	notation for a constant
+딣	Complex.conj_tsum	notation for a constant
+딤	CategoryTheory.Limits.pullback.snd	notation for a constant
+딥	And.right	notation for a constant
+딦	Algebra.leftMulMatrix_eq_repr_mul	notation for a constant
+딧	Algebra.adjoin_le	notation for a constant
+딨	AlgHom.mk	notation for a constant
+딩	AlgHom.comp_apply	notation for a constant
+딪	AddSemigroupIdeal	notation for a constant
+딫	AddMonoidHomClass	notation for a constant
+딬	AddMonoidHom.range	notation for a constant
+딭	by aesop	notation for a term
+딮	by aesop_cat	notation for a term
+딯	by bound	notation for a term
+따	by fun_prop	notation for a term
+딱	by grind	notation for a term
+딲	by lia	notation for a term
+딳	by measurability	notation for a term
+딴	by omega	notation for a term
+딵	by positivity	notation for a term
+딶	by simp	notation for a term
+딷	by simp [ * ]	notation for a term
+딸	by simp_all	notation for a term
+딹	by simpa	notation for a term
+딺	by tauto	notation for a term
 Ăx	AddChar.map_add_eq_mul	alias of a theorem, used through field notation
 ċb	AddChar.map_sub_eq_div	alias of a theorem, used through field notation
 Ć8	AddEquiv.apply_eq_iff_eq	alias of a theorem, used through field notation

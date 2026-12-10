@@ -1,6 +1,6 @@
 -- Modified from user8485720/grh-golf-entry (commit 18efe4c), itself modified from lsernau/grh-lean, compact edition (commit 72fead10), Apache-2.0: keywords, library names and some more of the entry's names are written with the aliases and notations that b.lean declares; `f (g x)` is written with `<|` where that is the same term; layout redone. See NOTICE.
 -- The proof is Levent Alpöge's, with Claude.
-import b5 ЛCategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory NumberField ň Obj Lz Ph A8 Scheme TJ P9 Category Over Spec IsLocalRing FintХpullback.lift_fst pullback.lift_snd Ρ.ÅŨ Èĵ Èå ÂὨ ÎŠ ῒ Ãὐ AddChar.map_add_eq_mul Finset.prod_ne_zero_iff Int.cast_smul_eq_zsmul funext_iffМ[-simp]map_smulБ{V ι κ:가}[ż V]{S}[꼉S][IsLocallyNoetherian S][갧ι]{η:κ→_}(j:ι→κ)(Ἷ:@Áē ι S(η<|j·))О[갧ι]ПЖLz.Ρ.pi{K X t V}[갆K]{M:K→Lz X ι}{θ:ι→V→ℂ}{w:K→V}(h:∀l,(M l).Ρ(AЗ⟨ℂ⟩)t(θ·нw l)):(Lz.pi M).Ρ tλμ↦∏l,θ(μ l)(w l)ФӼΡНἿЖÏŃ{O A}[갊O]{e:∀i,V→(궿(η i)⟶A)}(ἃ:∀i,Àῗλv↦(긙(e i v)н𝟙간)Ч)(s:Àῗλs:κ×V↦(e sЧsШ).left)[Flat A.hom][곖A.hom](ἁ:Ç𝕲 Sλt↦꼉нpullback A.hom t){f:O→_}{F:κ→OѓVҋℂ]V}(q:∀d i z,e i z≫f d=e i(F i d z))m o(ἀ:∀i y z,e i(y+z)=긙(e i y)(e i z)≫m)(ἄ:∀i,굘간≫o=e i 0):∃(_:Àώ A)(_:ÀÀ O A)(ε:∀_,VҢ_),e=(ε··)∧∀c i z,c•e i z=e i(F i c z)ФЯ⟨t,_:Flat(A⊗A).hom⟩Зs.prod Ἷ sЧ(ἃ·Ч),Flat.comp(pullback.fst각)간;РЗt.prod Ἷ sЧ(ἃ·ЧЧ);еС_:A8 AЗ{AddGrpObj.mk(toAddMonObjЗ⟨o,m,(λ_ A).inv_comp_eq_idЧ(?_:긙(굘A)(𝟙 A)≫_=_),(ρ_ A).inv_comp_eq_idЧ(?_:긙(𝟙 A)(굘A)≫_=_),(α_ A A A).inv_comp_eqЧ ?_⟩)(fн-1) ?_ ?_ with add_comm:=?_};С_З@ÀÀ.mk간O간A간(λT↦@.ofMinimalAxioms간간간간⟨꾱(· ≫f·)⟩(РЗÅ𝓅(fЗf·) ?_;(add_comp··간))(λ _ _↦(· ≫=?_ТÔ (comp_add각)))(λ _ _↦(· ≫=(?_:_=_≫_)))(· ≫=(?_:_=𝟙 A)))λ _ _ _↦(assoc각).ą;⟨.mk(toSmoothЗopen HasRingHomProperty RingHom MorphismProperty Hom Pullback in smoothLocus_eq_top_iffЧ(À6λy _↦Р⟨k,_,_,t,a,H⟩ЗἁнA.hom y;Р⟨⟨x,b,a⟩,ἂ,u,n⟩З걗((isClosedMap간).specializingMap a)нÄὺ t;С⟨W,v,m,e⟩ЗËΑн(mem_preimage간)Шнa▸n⟨⟩;СЗ(appLE간ἂ W e)Ч.toAlgebra;b.mem_open(smoothLocus간)Ш((formallySmooth_stalkMap_iff ἂ u W v e m)Шн@.of_formallySmooth_fiber간간간간간(flat_appLE간u v간)(finitePresentation_appLE간u v간)간간간간⟨갏⟩(smooth_algebraMapЧнÄŠЧнÁĎ(.paste_horiz(.of_horiz_isIso⟨(fiberToSpecResidueFieldIso각)Ш.w⟩)нËĈ(.of_horiz_isIso_mono⟨id_comp간⟩)н굼간간)нАԵ←Hom.comp_apply,u.Ąp간v,Hom.comp_apply,v.fromSpec_primeIdealOf,a;жinstDescendsAlongSchemeSmoothMinMorphismPropertySurjectiveFlatQuasiCompactЧ(ËĈ(.paste_vert(.of_hasPullback각)н.of_hasPullback간t)н겉н굯k).flip(АҘбѽ)нÁĎ(.of_hasPullback각)нcomp_mem간간간갰н(Êᾨ t).Îł간(Opens.ι간)((pullback.snd간t).dense_smoothLocus_of_perfectFieldТnonempty_iffШ(exists_preimage_pullback x간a).Ĉ8).to_subtypeнՀ←smoothLocus_eq_top_iff,←preimage_smoothLocus_eq)Ч)))λm ἀ↦m.cast_smul_eq_nsmul O(𝟙 A)▸sШ.Æί간간λz↦Ю$(q m간((mз:ℂ)•zШ))Ч).ÔнՉ←smul_assoc,ἀ],‹_›,(.mk'간<|ἀ·),갏,q⟩бжÀῗ.hom_ext ‹_›нАЩ+zetaDelta[←ἀ,q,←assoc,Hom.add_def,AddMonObj.add]бЭ
+import b5 ЛCategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory NumberField ň Obj Lz Ph A8 Scheme TJ P9 Category Over Spec IsLocalRing FintХpullback.lift_fst pullback.lift_snd Ρ.ÅŨ Èĵ Èå ÂὨ ÎŠ ῒ Ãὐ AddChar.map_add_eq_mul Finset.prod_ne_zero_iff Int.cast_smul_eq_zsmul funext_iffМ[-simp]map_smulБ{V ι κ:가}[ż V]{S}[꼉S][뒑S][갧ι]{η:κ→_}(j:ι→κ)(Ἷ:@Áē ι S(η<|j·))О[갧ι]ПЖLz.Ρ.pi{K X t V}[갆K]{M:K→Lz X ι}{θ:ι→V→ℂ}{w:K→V}(h:∀l,(M l).Ρ(AЗ⟨ℂ⟩)t(θ·нw l)):(Lz.pi M).Ρ tλμ↦∏l,θ(μ l)(w l)ФӼΡНἿЖÏŃ{O A}[갊O]{e:∀i,V→(궿(η i)⟶A)}(ἃ:∀i,Àῗλv↦(긙(e i v)н𝟙간)Ч)(s:Àῗλs:κ×V↦(e sЧsШ).left)[덃A.hom][곖A.hom](ἁ:Ç𝕲 Sλt↦꼉нpullback A.hom t){f:O→_}{F:κ→OѓVҌℂ]V}(q:∀d i z,e i z≫f d=e i(F i d z))m o(ἀ:∀i y z,e i(y+z)=긙(e i y)(e i z)≫m)(ἄ:∀i,굘간≫o=e i 0):∃(_:Àώ A)(_:ÀÀ O A)(ε:∀_,VҢ_),e=(ε··)∧∀c i z,c•e i z=e i(F i c z)ФЯ⟨t,_:덃(A⊗A).hom⟩Зs.prod Ἷ sЧ(ἃ·Ч),Flat.comp(pullback.fst각)간;РЗt.prod Ἷ sЧ(ἃ·ЧЧ);еС_:A8 AЗ{AddGrpObj.mk(toAddMonObjЗ⟨o,m,(λ_ A).inv_comp_eq_idЧ(?_:긙(굘A)(𝟙 A)≫_=_),(ρ_ A).inv_comp_eq_idЧ(?_:긙(𝟙 A)(굘A)≫_=_),(α_ A A A).inv_comp_eqЧ ?_⟩)(fн-1) ?_ ?_ with add_comm:=?_};С_З@ÀÀ.mk간O간A간(λT↦@.ofMinimalAxioms간간간간⟨꾱(· ≫f·)⟩(РЗÅ𝓅(fЗf·) ?_;(add_comp··간))(λ 간간↦(· ≫=?_ТÔ (comp_add각)))(λ 간간↦(· ≫=(?_:_=_≫_)))(· ≫=(?_:_=𝟙 A)))λ 간간간↦(assoc각).ą;⟨.mk(toSmoothЗopen HasRingHomProperty RingHom MorphismProperty Hom Pullback in smoothLocus_eq_top_iffЧ(À6λy간↦Р⟨k,_,_,t,a,H⟩ЗἁнA.hom y;Р⟨⟨x,b,a⟩,ἂ,u,n⟩З걗((isClosedMap간).specializingMap a)нÄὺ t;С⟨W,v,m,e⟩ЗËΑн(mem_preimage간)Шнa▸n⟨⟩;СЗ(appLE간ἂ W e)Ч.toAlgebra;b.mem_open(smoothLocus간)Ш((formallySmooth_stalkMap_iff ἂ u W v e m)Шн@.of_formallySmooth_fiber간간간간간(flat_appLE간u v간)(finitePresentation_appLE간u v간)간간간간⟨갏⟩(smooth_algebraMapЧнÄŠЧнÁĎ(.paste_horiz(.of_horiz_isIso⟨(fiberToSpecResidueFieldIso각)Ш.w⟩)нËĈ(.of_horiz_isIso_mono⟨녇간⟩)н굼간간)нАԵ←Hom.comp_apply,u.Ąp간v,Hom.comp_apply,v.fromSpec_primeIdealOf,a;жinstDescendsAlongSchemeSmoothMinMorphismPropertySurjectiveFlatQuasiCompactЧ(ËĈ(.paste_vert(.of_hasPullback각)н.of_hasPullback간t)н겉н굯k).flip(АҘбѽ)нÁĎ(.of_hasPullback각)нcomp_mem간간간갰н(Êᾨ t).Îł간(Opens.ι간)((딤간t).dense_smoothLocus_of_perfectFieldТnonempty_iffШ(exists_preimage_pullback x간a).Ĉ8).to_subtypeнՀ←smoothLocus_eq_top_iff,←preimage_smoothLocus_eq)Ч)))λm ἀ↦m.cast_smul_eq_nsmul O(𝟙 A)▸sШ.Æί간간λz↦Ю$(q m간((mз:ℂ)•zШ))Ч).ÔнՉ←smul_assoc,ἀ],‹_›,(.mk'간<|ἀ·),갏,q⟩бжÀῗ.hom_ext ‹_›нАЩ+zetaDelta[←ἀ,q,←assoc,Hom.add_def,AddMonObj.add]бЭ
 unseal ň.ῃ ň.ÁÓП
 ЕÎ𝔃{E}[Field E][Ὕ E]{D:ὑ E}{R}{π:S⟶Spec R}
   {φ:𝓞 EѓR}(ἕ:Mono(Ą φ))(ἓ:∀i c,(preimage(η i≫π≫Ą φ)).hom c=Φ v₀
@@ -39,13 +39,13 @@ unseal ň.ῃ ň.ÁÓП
         v⟩U↦ՉÀŤ,ἇ각,Ղἇ각ЫU,P,ν,↓Over.w,mul_assoc,
         ←ՂP,ν,mul_assocЫ(x i).ÍῺ(wЗu)(q b)rfl(q !b)(μЗ
         μ∘.inr)(μ'Зν)(Հν,y,P)v,mul_left_comm((x i).ᾓ o 0)з]⟩).elim
-      λ _ H↦(Ἇ.É𝓾 HЧ(Å𝖖간(갂hN)(Pi.hom_ext간간))
+      λ 간H↦(Ἇ.É𝓾 HЧ(Å𝖖간(갂hN)(Pi.hom_ext간간))
       HШЧλz↦.pi(tЗ(Pi.liftλk↦e간간)Ч)λk↦А
-      Ӻ←comp_leftЫἀ간간).impλ _ k↦And.intro(kЧ⟨⟨·,·⟩,·⟩)(kШ▸HШШ)
+      Ӻ←comp_leftЫἀ간간).impλ 간k↦And.intro(kЧ⟨⟨·,·⟩,·⟩)(kШ▸HШШ)
   Я⟨g,ἒ,-⟩ЗH a(-1)(Հ←Ἁ)
   Сμ kЗg≫Pi.π간(.inr(.inr k))
   гf qЫ(Áὄ(xЗ·)Т1 (ἄ.ge⟨⟩) (AddSubgroup.ofSub {d|∃f,∀i a,
-    e i a≫f=e i((x i).ᾖ d a)}⟨1,𝟙간,Ձ⟩λ _⟨f,h⟩_⟨k,l⟩↦⟨lift k f≫μ
+    e i a≫f=e i((x i).ᾖ d a)}⟨1,𝟙간,Ձ⟩λ 간⟨f,h⟩_⟨k,l⟩↦⟨lift k f≫μ
     (.inl true),Հ*,μ,←assoc,neg_add_eq_sub,sub_eq_add_neg⟩).toIntSubmodule
     λ| _,⟨l,rfl⟩=>⟨lift(𝟙 A)(𝟙 A)≫μ(.inr l),Հμ,ἒ,←assoc⟩)
   Я⟨_,_,e,rfl,ἄ⟩ЗÏŃ j Ἷ ἅ ἂ Ἅ
@@ -65,7 +65,7 @@ unseal ň.ῃ ň.ÁÓП
       $(w Ἂ z 0)-$(@w(-star D.β)b(Հ←Ἂ,mul_comm)z z),
       $(w Ἁ y 0)-$(w Ἁ y(star D.β•z))))
     Ӹύ.Ὄ,ύ.Àí,sub_smul,
-      D.Kdяthis⊢;Ѐ*-this;ӿsub_eq_add_neg]
+      D.Kdюthis⊢;Ѐ*-this;ӿsub_eq_add_neg]
   Рἆ iЗÉΟ(AЗA)(η i)
   СL i:(.mk(η i)⟶A)ё𝓞 E]_З((ἆ i).pointEquiv(TЗ𝟙__)).symmЧ
   РH i u:(L i u)Ч=(lift u(𝟙간))ЧЗ
@@ -82,7 +82,7 @@ unseal ň.ῃ ň.ÁÓП
   е⟨{
     A:=A,N:=N,QI:=w,K_:=ἃ,embeds:=hN,η:=ς
     Jr t T _ _ q h:=А
-      ӝӨ
+      ӝӧ
         РL i l kЗՂthetaShift_apply,←eq_inv_mul_iff_mul_eq₀,
           ←P9.Àᾙ.eq_1
           Ы((x i).Äΰ(sЗl)(ÅΎ간)k)
@@ -94,14 +94,14 @@ unseal ň.ῃ ň.ÁÓП
         РF f g(h:=byЩ+contextual[v,Lc])(a:Ij f간∧
           Ij g(iInf W.uncurry):=
           byЩ+contextual[Ij,Ἃ간간간])Зa.elim Ἆ.ÂÓ h간t(ՀhW)
-        е⟨λs↦⟨(r s·간t),F간1,λ _ _↦F간(_ *_)⟩,λs u↦F각,λu s↦
+        е⟨λs↦⟨(r s·간t),F간1,λ 간간↦F간(_ *_)⟩,λs u↦F각,λu s↦
           Îᾐ간간λl m B y a b↦⟨⟨uЧ•l-s,ՀN.5,
           ÆâЧa,↓ÆῪ,smul_smul,AddChar.val_isUnit,IsUnit.map,
-          -AddChar.coe_mk⟩,λj↦?_⟩,λs h↦ÃῬλ _ _ _ _ a↦ἂ.ÂÓ
+          -AddChar.coe_mk⟩,λj↦?_⟩,λs h↦ÃῬλ 간간간간a↦ἂ.ÂÓ
           (hnЧ각)Ч(hnЧ각)Ч(Ձ+contextual[ἀ각,ÎΉ간s
           h])간간a,ՃЫἑ.map(preimage(t≫π)).hom,
           λs h↦ՌдF(∑l:D.l6.addSubgroupOf D.T,r s l^2)0(А
-          Щ+contextual[v];жλi _↦(((x i).bR간^2).compAddMonoidHom
+          Щ+contextual[v];жλi간↦(((x i).bR간^2).compAddMonoidHom
           (AddSubgroup.subtype간)).sum_eq_zero_iff_ne_zeroШ
             (h∘(x i).Îᾣ s∘Åľ))⟩
         СfЗÀℨ(σ⟨s,D.Ç𝓊 sШ⟩)
@@ -113,11 +113,11 @@ unseal ň.ῃ ň.ÁÓП
           Щ+contextual[v,ἀ각,L,H,←comp_left,field,f,Ἀ,←map_zsmul,←map_add])
           간(y≫qЧ)(АӸf,←w,ß.comp,hW,-comp_add;и)
     signature b _ s _:=ÈῊ
-      s▸АӝӨЪЫ(Íᾛ ἃ간).impλV⟨z,m,J⟩↦⟨z,_,
+      s▸АӝӧЪЫ(Íᾛ ἃ간).impλV⟨z,m,J⟩↦⟨z,_,
       J rfl,.Ïn(Éῌ Ἷ)(λ⟨i,_,E⟩↦(x(j i)).4.elimλε ἅ↦
       ((u간).Íℇ(FЗ(x(j i)).ᾖ)(Հ
 t,←ἄ)(J E)(ἆ간)(x(j i)).Dw.Éῶ)Ш(А
-      пε.symm((1,0),0),?_,?_,Φ v₀(star D.β.val-D.β)•.fst각ѝ.fst각ѝεЧб
+      пε.symm((1,0),0),?_,?_,Φ v₀(star D.β.val-D.β)•.fst각ў.fst각ўεЧб
         Щ+contextual[Ղ←EЫἓ(j i),←ε.injective.eq_iff,D.JO,
         λa z↦ՃЫЮ$(ἅ a)(ε z)),Prod.ext_iff,sub_mul,map_smul]))간
       (.map간(Ղ←assocЫἘ.map(preimage
