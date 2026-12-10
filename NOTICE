@@ -1,0 +1,63 @@
+GRH: a Lean 4 proof of the Generalized Riemann Hypothesis for Dirichlet L-functions (compact edition)
+Copyright 2026 Anthropic, PBC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product is a rewriting of Levent Alpöge's Lean proof (see README.md). src/Statements.lean and the names and
+types of the five theorems in src/Main.lean are taken from that proof unchanged; lakefile.toml is adapted from it.
+
+This product depends on, but does not include, Lean 4 (https://github.com/leanprover/lean4) and Mathlib
+(https://github.com/leanprover-community/mathlib4), both under the Apache License, Version 2.0, and Mathlib's
+dependencies. The build tool fetches Mathlib and its dependencies from their public repositories at the revisions
+pinned in lake-manifest.json: batteries, aesop, Qq, ProofWidgets4, import-graph, LeanSearchClient and plausible
+under the Apache License, Version 2.0, and Cli (leanprover/lean4-cli) under the MIT License (Copyright (c) 2021
+mhuisi).
+
+src/Lib/General/LinearAlgebra/Base.lean restates about twenty lemma statements on matrices from Mathlib
+(copyright the Mathlib authors, Apache License, Version 2.0) for classical decidability.
+
+Some declarations, or parts of their proofs, adapt definitions, statements and proofs from Mathlib, with changes
+(copyright the Mathlib authors, Apache License, Version 2.0).
+See ATTRIBUTION.md.
+
+Modifications, November 2026 (user8485720): src/Main.lean and the files under src/Lib and src/New
+were laid out again for the Shortest Riemann Hypothesis Proof challenge
+(https://github.com/open-challenges/shortest-riemann-hypothesis-proof). Comments were removed. Apart
+from that, only whitespace, `;` separators, parentheses, `{ }` blocks (some in place of `·` blocks),
+`λ` in place of `fun`, and `(x : _)` in place of a bare binder `x` of a structure field were
+changed; no statement, definition, name or proof step was added or removed. Each modified file says
+so in its first line. src/Statements.lean is unchanged.
+
+Modifications, December 2026 (user8485720): starting again from the compact edition, with comments
+removed, 9,704 names of its declarations and namespaces were shortened to one or two letters;
+1,585 theorems of Mathlib and Lean are used through short aliases declared in the entry (`alias`);
+local variable names were shortened; the 792 files under src/Lib and src/New were merged into the
+270 files at the top of src/; the layout was redone as in November; and where the new names or the
+merged files changed how Lean elaborates a proof (for example the order in which `simp` tries
+lemmas, which depends on names, instance search, or section variables), that proof was adjusted.
+maps/names.tsv lists each new name with the name it replaces, and maps/modules.tsv the file that
+now holds each original file; the file named above as src/Lib/General/LinearAlgebra/Base.lean is
+now part of src/b.lean. Each modified file says so in its first line. src/Statements.lean, and the
+names and statements of the five theorems in src/Main.lean, are unchanged.
+
+The scripts under tools/ are new. tools/leaderboard_count.py is adapted from scripts/count_lines.py,
+and the patterns in tools/ci_text_checks.py are taken from scripts/flags.py, of that challenge
+(Copyright 2026 the Open Challenge List contributors, Apache License, Version 2.0).
+
+Modifications, December 2026 (see the commit author): starting from user8485720/grh-golf-entry at
+commit 18efe4c, every file under src/ except Statements.lean was written again by a program
+(tools/golf2.py) from the syntax trees that Lean produces for that entry. src/b.lean now begins with
+a prelude (namespace ZZ9) that declares: for about 246 keywords and symbols of Lean's and
+Mathlib's syntax, a second parser of the same syntax kind in which the keyword is one character
+(some for a sequence such as `:= by`, `simp [`, `.1`); a parser for an application whose arguments
+are attached without white space; one-character notations for 1168 constants of Lean and
+Mathlib and for terms such as `by simp`; and 424 more aliases (`alias`) of
+theorems of Mathlib and Lean that are used through field notation. With these the proofs are
+written more compactly; a further 783 names of the entry's own declarations were
+shortened; `f a (g x)` is written `f a <| g x` where that is the same term; and the layout was
+redone. No statement, definition or proof step was added or removed. Where the compact form
+changed how Lean elaborates a proof, that command keeps its earlier form. maps/keywords.tsv lists
+every character with what it stands for, maps/names2.tsv each new name with the name it replaces.
+Each modified file says so in its first line. src/Statements.lean, and the names and statements of
+the five theorems in src/Main.lean, are unchanged. The scripts under tools/ that made the text are
+new (golf2.py, golflib.py, the mkcfg scripts, rename.py, notate.py and the others next to them).

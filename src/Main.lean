@@ -1,0 +1,3 @@
+-- Modified from user8485720/grh-golf-entry (commit 18efe4c), itself modified from lsernau/grh-lean, compact edition (commit 72fead10), Apache-2.0: keywords, library names and some more of the entry's names are written with the aliases and notations that b.lean declares; `f (g x)` is written with `<|` where that is the same term; layout redone. See NOTICE.
+-- The proof is Levent Alpöge's, with Claude.
+import j6 ЕriemannHypothesis:RiemannHypothesisЗNew.Ïᾖ New.ËþЕriemannZeta_eq_zero_re:RiemannZetaZerosOnLineЗriemannHypothesisЕLFunction_ne_zero_of_half_lt_re:DirichletLNonvanishingRightOfHalfЗNew.ËþЕLFunction_eq_zero_re:DirichletLZerosOnLineЗNew.Ï𝔶 New.ËþЕLFunction_eq_zero_re_of_isPrimitive:PrimitiveDirichletLZerosOnLineЗλN _ χ _↦LFunction_eq_zero_re N χ
